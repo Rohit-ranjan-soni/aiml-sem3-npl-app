@@ -22,7 +22,7 @@ cp .env.example .env
 
 Add your own `ANTHROPIC_API_KEY` to `.env`, open `feedback_intelligence.ipynb`, choose the `feedback-intelligence` kernel and run all cells. See the [Assignment 1 README](Assignment-1/README.md) for details and troubleshooting.
 
-The results currently in the notebook and in `Assignment-1/outputs/` come from a test run outside the lab. Running the notebook replaces them.
+The results currently in the notebook and in `Assignment-1/outputs/` come from a test run outside the lab. Running the notebook replaces them. That run used a stricter rule for flagging ambiguous feedback than the current prompt, so the saved ambiguity flags do not match the code until the notebook is run again.
 
 ## Rules for the team
 
