@@ -15,7 +15,7 @@ The notebook cleans customer feedback, uses Claude (through the Anthropic API) t
 | `screenshots/` | Prayogshala Virtual Lab screenshot |
 | `.env.example` | Template for the configuration properties |
 
-The dataset is synthetic. It was created for this assignment with AI assistance and contains no real customer data.
+The dataset is synthetic. It was created for this assignment and contains no real customer data.
 
 ## 1. Install
 
