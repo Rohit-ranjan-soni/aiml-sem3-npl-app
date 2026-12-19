@@ -60,7 +60,7 @@ An environment variable takes priority over `.env`. `ANTHROPIC_MODEL` is optiona
 jupyter notebook feedback_intelligence.ipynb
 ```
 
-Choose the `feedback-intelligence` kernel, then **Run > Run All Cells**. A full run makes 29 API calls.
+Choose the `feedback-intelligence` kernel, then **Run > Run All Cells**. A full run makes 29 API calls, plus a few more if the LLM leaves entries out and they are sent again. The test run took about 2.5 minutes and cost about $0.72.
 
 To run it without opening the notebook:
 
@@ -77,4 +77,4 @@ jupyter nbconvert --to notebook --execute --inplace \
 | `AuthenticationError` | The key is wrong or has been revoked |
 | `credit balance is too low` | Add credits under Billing in the Claude Console |
 | `APIConnectionError` | The machine cannot reach `api.anthropic.com` |
-| `returned ids ... do not match` | The LLM skipped or repeated an entry; run the cell again |
+| `no result for ... after 3 attempts` | The LLM kept leaving out an entry; run the cell again |

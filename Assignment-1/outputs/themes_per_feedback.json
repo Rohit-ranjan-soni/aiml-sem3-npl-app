@@ -12,7 +12,7 @@
       "music pauses when adjusting earbud"
     ],
     "expectations":[
-
+      "less sensitive touch controls"
     ]
   },
   {
@@ -27,7 +27,7 @@
       "tracking stuck on shipped for a week"
     ],
     "expectations":[
-      "wants to know where order is"
+      "know where order is"
     ]
   },
   {
@@ -43,7 +43,7 @@
       "paid full amount"
     ],
     "expectations":[
-      "coupon discount applied at checkout"
+      "coupon discount applied"
     ]
   },
   {
@@ -85,10 +85,10 @@
       }
     ],
     "concerns":[
-      "address entered three times before order accepted"
+      "address entry required three times"
     ],
     "expectations":[
-      "address accepted on first entry"
+      "address accepted first time"
     ]
   },
   {
@@ -103,7 +103,7 @@
 
     ],
     "expectations":[
-      "information about festive sale before purchase"
+      "information about upcoming festive sale"
     ]
   },
   {
@@ -203,7 +203,7 @@
       }
     ],
     "concerns":[
-      "box crushed on arrival",
+      "box arrived crushed",
       "speaker scratched"
     ],
     "expectations":[
@@ -250,7 +250,7 @@
     ],
     "concerns":[
       "refund not received after a month",
-      "promised five-day refund not met"
+      "promised five-day refund missed"
     ],
     "expectations":[
       "refund within five days as promised"
@@ -269,7 +269,7 @@
       },
       {
         "theme":"sleep tracking",
-        "sentiment":"Negative"
+        "sentiment":"Neutral"
       }
     ],
     "concerns":[
@@ -284,7 +284,7 @@
     "feedback_id":"F018",
     "themes":[
       {
-        "theme":"product performance",
+        "theme":"product functionality",
         "sentiment":"Neutral"
       }
     ],
@@ -299,7 +299,7 @@
     "feedback_id":"F019",
     "themes":[
       {
-        "theme":"product packaging",
+        "theme":"packaging",
         "sentiment":"Positive"
       },
       {
@@ -326,7 +326,7 @@
         "sentiment":"Positive"
       },
       {
-        "theme":"app setup guidance",
+        "theme":"app guidance",
         "sentiment":"Positive"
       }
     ],
@@ -349,7 +349,7 @@
 
     ],
     "expectations":[
-      "bundle discounts for buying two pairs"
+      "bundle discount for buying two pairs"
     ]
   },
   {
@@ -367,10 +367,10 @@
     "concerns":[
       "app text too small",
       "text cannot be enlarged",
-      "difficult for older users"
+      "older users struggle to use app"
     ],
     "expectations":[
-      "ability to enlarge app text"
+      "option to enlarge app text"
     ]
   },
   {
@@ -400,7 +400,7 @@
 
     ],
     "expectations":[
-      "option to customise home screen widgets"
+      "customisable home screen widgets"
     ]
   },
   {
@@ -413,8 +413,7 @@
     ],
     "concerns":[
       "rude agent",
-      "agent read from script",
-      "agent did not listen"
+      "agent read from script instead of listening"
     ],
     "expectations":[
       "agent who listens"
@@ -433,12 +432,12 @@
       }
     ],
     "concerns":[
-      "order nine days late",
-      "no delivery updates"
+      "order arrived nine days late",
+      "no delivery updates sent"
     ],
     "expectations":[
-      "timely delivery",
-      "order status updates",
+      "on-time delivery",
+      "updates on delayed orders",
       "to be contacted"
     ]
   },
@@ -463,18 +462,14 @@
       {
         "theme":"order accuracy",
         "sentiment":"Negative"
-      },
-      {
-        "theme":"replacement shipment",
-        "sentiment":"Negative"
       }
     ],
     "concerns":[
-      "wrong colour earbuds received",
-      "waiting for replacement shipment"
+      "received wrong colour earbuds",
+      "must wait for replacement shipment"
     ],
     "expectations":[
-      "receive white earbuds as ordered"
+      "receive the white earbuds ordered"
     ]
   },
   {
@@ -486,10 +481,10 @@
       }
     ],
     "concerns":[
-      "hinge came loose within a month"
+      "case hinge came loose within a month"
     ],
     "expectations":[
-      "durable charging case hinge"
+
     ]
   },
   {
@@ -520,23 +515,22 @@
       }
     ],
     "concerns":[
-      "battery lasts only two hours",
-      "degraded after three months"
+      "battery lasts only two hours after three months"
     ],
     "expectations":[
-      "battery should last longer on a three-month-old product"
+
     ]
   },
   {
     "feedback_id":"F033",
     "themes":[
       {
-        "theme":"warranty charge",
+        "theme":"warranty pricing",
         "sentiment":"Negative"
       }
     ],
     "concerns":[
-      "charged extra for warranty"
+      "unexpected extra warranty charge"
     ],
     "expectations":[
       "warranty included in price"
@@ -700,7 +694,7 @@
     "feedback_id":"F046",
     "themes":[
       {
-        "theme":"support staff manner",
+        "theme":"support staff courtesy",
         "sentiment":"Positive"
       },
       {
@@ -712,7 +706,7 @@
       "issue unresolved after two weeks"
     ],
     "expectations":[
-      "issue to be resolved"
+      "issue resolved promptly"
     ]
   },
   {
@@ -768,7 +762,11 @@
     "feedback_id":"F051",
     "themes":[
       {
-        "theme":"value for money",
+        "theme":"price",
+        "sentiment":"Neutral"
+      },
+      {
+        "theme":"product quality",
         "sentiment":"Positive"
       }
     ],
@@ -784,6 +782,14 @@
     "themes":[
       {
         "theme":"sound quality",
+        "sentiment":"Positive"
+      },
+      {
+        "theme":"bass",
+        "sentiment":"Positive"
+      },
+      {
+        "theme":"vocal clarity",
         "sentiment":"Positive"
       }
     ],
@@ -803,10 +809,10 @@
       }
     ],
     "concerns":[
-      "price raised by 20 percent"
+      "price raised 20 percent"
     ],
     "expectations":[
-
+      "stable pricing"
     ]
   },
   {
@@ -825,7 +831,7 @@
       "price too high"
     ],
     "expectations":[
-
+      "lower price"
     ]
   },
   {
@@ -834,10 +840,14 @@
       {
         "theme":"chat support",
         "sentiment":"Positive"
+      },
+      {
+        "theme":"device pairing",
+        "sentiment":"Neutral"
       }
     ],
     "concerns":[
-
+      "pairing problem"
     ],
     "expectations":[
 
@@ -855,7 +865,7 @@
       "strap snapped after five weeks"
     ],
     "expectations":[
-      "better materials"
+      "better strap materials"
     ]
   },
   {
@@ -909,6 +919,10 @@
       {
         "theme":"price",
         "sentiment":"Positive"
+      },
+      {
+        "theme":"feature set",
+        "sentiment":"Positive"
       }
     ],
     "concerns":[
@@ -958,6 +972,10 @@
       {
         "theme":"delivery partner communication",
         "sentiment":"Positive"
+      },
+      {
+        "theme":"delivery rescheduling",
+        "sentiment":"Positive"
       }
     ],
     "concerns":[
@@ -971,12 +989,12 @@
     "feedback_id":"F067",
     "themes":[
       {
-        "theme":"earbuds battery life",
+        "theme":"earbud battery life",
         "sentiment":"Negative"
       }
     ],
     "concerns":[
-      "earbuds die before commute ends"
+      "earbuds battery dies before commute ends"
     ],
     "expectations":[
       "battery lasting a full commute"
@@ -994,14 +1012,14 @@
       "order marked delivered but not received"
     ],
     "expectations":[
-      "order actually delivered to address"
+      "order delivered to address"
     ]
   },
   {
     "feedback_id":"F070",
     "themes":[
       {
-        "theme":"chatbot support",
+        "theme":"support chatbot",
         "sentiment":"Negative"
       },
       {
@@ -1010,7 +1028,7 @@
       }
     ],
     "concerns":[
-      "chatbot goes in circles",
+      "chatbot goes round in circles",
       "no way to reach a human"
     ],
     "expectations":[
@@ -1055,7 +1073,7 @@
     "feedback_id":"F073",
     "themes":[
       {
-        "theme":"smartwatch price",
+        "theme":"price",
         "sentiment":"Negative"
       },
       {
@@ -1064,11 +1082,11 @@
       }
     ],
     "concerns":[
-      "price nearly double competitors",
+      "price nearly double similar smartwatches",
       "no extra features to justify price"
     ],
     "expectations":[
-      "price in line with similar smartwatches"
+      "price comparable to similar smartwatches"
     ]
   },
   {
@@ -1095,7 +1113,7 @@
       }
     ],
     "concerns":[
-      "45-minute hold time",
+      "45 minutes on hold",
       "call disconnected"
     ],
     "expectations":[
@@ -1125,7 +1143,7 @@
     "feedback_id":"F078",
     "themes":[
       {
-        "theme":"app sync stability",
+        "theme":"app watch sync",
         "sentiment":"Negative"
       }
     ],
@@ -1133,7 +1151,7 @@
       "app crashes when syncing watch"
     ],
     "expectations":[
-      "app syncs watch without crashing"
+      "watch syncs without app crashing"
     ]
   }
 ]

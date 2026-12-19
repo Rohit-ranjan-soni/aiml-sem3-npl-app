@@ -1,25 +1,25 @@
-Section,Insight,Entries cited,Quotes are real,Sentiment fits,Recurrence holds
-Major concern,Battery life falls well short of expectations,4,True,True,
-Major concern,Customers cannot reach support,3,True,True,
-Major concern,Tickets and refunds are left unresolved,3,True,True,
-Major concern,"Orders go missing, arrive late or arrive wrong",5,True,True,
-Major concern,App stability and connectivity problems,2,True,True,
-Appreciated feature,Audio quality,3,True,True,
-Appreciated feature,"Design, comfort and build",4,True,True,
-Appreciated feature,Helpful support once a customer gets through,4,True,True,
-Appreciated feature,"Fast, flexible delivery when it works",3,True,True,
-Appreciated feature,Easy setup and seamless switching,3,True,True,
-Recurring complaint,Short battery life,2,True,True,True
-Recurring complaint,Hard to contact support,3,True,True,True
-Recurring complaint,Unresolved tickets and delayed refunds,3,True,True,True
-Recurring complaint,Poor tracking updates and late deliveries,3,True,True,True
-Recurring complaint,Price not justified,4,True,True,True
-Recurring complaint,App usability issues,3,True,True,True
-Recurring complaint,Parts breaking early,2,True,True,True
-Recurring complaint,Checkout problems,2,True,True,True
-Suggested improvement,"Investigate the reported battery drain on Nimbus Buds and the watch, including drain in power saving mode, and check whether real-world battery life matches the advertised figures.",3,True,True,
-Suggested improvement,"Add a route to a human agent from the chatbot, set and track email response targets, review why calls drop after long holds, and publish support hours on the website.",3,True,True,
-Suggested improvement,"Allow tickets to close only after the customer confirms the issue is resolved, and monitor refunds against the promised timeframe with escalation when one is overdue.",2,True,True,
-Suggested improvement,"Investigate the app crashes during watch sync and the reported Bluetooth drops, and review the navigation changes in the latest update, including adding adjustable text size.",3,True,True,
-Suggested improvement,"Review courier performance on tracking updates, delivery confirmation and express delivery times, and send customers proactive notice of delays.",3,True,True,
-Suggested improvement,"Investigate the early failures of charging case hinges and watch straps, and review replacement strap pricing.",3,True,True,
+Section,Insight,Entries cited,Quotes are real,Sentiment fits,Recurrence holds,Themes match
+Major concern,Support is hard to reach and issues go unresolved,6,True,True,,True
+Major concern,Battery life falls far short of expectations,4,True,True,,True
+Major concern,Late deliveries and unreliable tracking,4,True,True,,True
+Major concern,App crashes and is hard to use,3,True,True,,True
+Major concern,Hardware parts failing early,2,True,True,,True
+Appreciated feature,Sound quality and noise cancellation,3,True,True,,True
+Appreciated feature,Helpful support agents,3,True,True,,True
+Appreciated feature,Fast and flexible deliveries,3,True,True,,True
+Appreciated feature,"Good value, especially with discounts",4,True,True,,True
+Appreciated feature,Robust build and waterproofing,2,True,True,,True
+Recurring complaint,Unreachable or ineffective support,5,True,True,True,True
+Recurring complaint,Poor battery life,4,True,True,True,True
+Recurring complaint,Slow delivery and missing tracking updates,4,True,True,True,True
+Recurring complaint,App usability and stability,3,True,True,True,True
+Recurring complaint,Prices seen as too high,4,True,True,True,True
+Recurring complaint,Parts breaking early,2,True,True,True,True
+Recurring complaint,Refund and warranty problems,2,True,True,True,True
+Recurring complaint,Website friction,2,True,True,True,True
+Suggested improvement,"Add a clear route from the chatbot to a human agent, set response-time targets for email and phone, and require customer confirmation before a ticket is closed.",6,True,True,,True
+Suggested improvement,"Investigate why earbud batteries degrade within months and why the watch drains overnight in power saving mode, and check that the advertised battery claims match real-world use.",4,True,True,,True
+Suggested improvement,"Fix the watch sync crash, add adjustable text size, and make features such as sleep tracking easy to find after updates.",3,True,True,,True
+Suggested improvement,"Audit courier performance on express and standard shipments, send proactive delay notifications, and investigate orders marked delivered that customers did not receive.",4,True,True,,True
+Suggested improvement,Run failure analysis on charging case hinges and watch straps to find out why they break within weeks.,2,True,True,,True
+Suggested improvement,"Make clear at checkout what warranty is included, and track refunds against the promised timeline.",2,True,True,,True

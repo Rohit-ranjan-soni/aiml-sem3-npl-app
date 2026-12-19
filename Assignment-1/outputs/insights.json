@@ -1,9 +1,45 @@
 {
-  "executive_summary": "Across 69 feedback entries, customers value the sound, design, comfort and build of the products, and several praise support and delivery when they work well. The most serious problems are battery life, where all 4 entries in that theme are negative, and difficulty getting support issues and refunds resolved. Customer Service has the joint-highest negative count of any category (7, alongside Product Quality). Delivery reliability, app stability and the perceived value of the price are further recurring sources of frustration.",
+  "executive_summary": "Customers like the sound quality, the build of the products, fast deliveries when they go well, and helpful individual support agents. The most damaging problems are support that is hard to reach or leaves issues unresolved, batteries that fall well short of expectations, and deliveries that are late or wrongly tracked. App instability and early hardware failures (case hinges and straps) add to the frustration, and pricing divides opinion: some see good value while others feel the products are overpriced. Fixing support access and investigating battery performance should come first.",
   "major_concerns": [
     {
-      "title": "Battery life falls well short of expectations",
-      "detail": "All 4 Battery Life entries are negative. Customers report earbuds and a watch draining far faster than expected, and one customer is unsure whether to keep the product.",
+      "title": "Support is hard to reach and issues go unresolved",
+      "detail": "Customers report unanswered emails, long hold times that end in disconnection, a chatbot with no route to a human, and tickets that are closed or left open without a fix.",
+      "themes": [
+        "Support Access and Resolution"
+      ],
+      "evidence": [
+        {
+          "feedback_id": "F004",
+          "quote": "I have sent three emails in two weeks and have not received a single reply"
+        },
+        {
+          "feedback_id": "F042",
+          "quote": "My ticket was closed without the problem being resolved."
+        },
+        {
+          "feedback_id": "F046",
+          "quote": "my issue is still open after two weeks"
+        },
+        {
+          "feedback_id": "F050",
+          "quote": "I am waiting for the outcome."
+        },
+        {
+          "feedback_id": "F070",
+          "quote": "there is no way to reach a human"
+        },
+        {
+          "feedback_id": "F076",
+          "quote": "I waited 45 minutes on hold and then the call was disconnected."
+        }
+      ]
+    },
+    {
+      "title": "Battery life falls far short of expectations",
+      "detail": "Customers report earbuds that last only a short time and a watch that drains overnight despite an advertised seven days, and for one customer this makes them unsure whether to keep the product.",
+      "themes": [
+        "Battery Life"
+      ],
       "evidence": [
         {
           "feedback_id": "F032",
@@ -15,7 +51,7 @@
         },
         {
           "feedback_id": "F049",
-          "quote": "the battery life is poor. I can't decide whether to keep them"
+          "quote": "the battery life is poor"
         },
         {
           "feedback_id": "F067",
@@ -24,86 +60,77 @@
       ]
     },
     {
-      "title": "Customers cannot reach support",
-      "detail": "Support Channel Access has 3 negative entries out of 5. Customers describe unanswered emails, a chatbot with no route to a human, and dropped calls after long holds.",
+      "title": "Late deliveries and unreliable tracking",
+      "detail": "Customers report late orders, express shipping that was slow, and tracking that stalls or gives no updates. One customer's order was marked delivered but never arrived.",
+      "themes": [
+        "Delivery Speed and Scheduling",
+        "Order Tracking and Updates"
+      ],
       "evidence": [
         {
-          "feedback_id": "F004",
-          "quote": "I have sent three emails in two weeks and have not received a single reply"
-        },
-        {
-          "feedback_id": "F070",
-          "quote": "there is no way to reach a human"
-        },
-        {
-          "feedback_id": "F076",
-          "quote": "I waited 45 minutes on hold and then the call was disconnected"
-        }
-      ]
-    },
-    {
-      "title": "Tickets and refunds are left unresolved",
-      "detail": "Customers report tickets closed without a fix, issues still open after weeks, and a refund overdue by a month.",
-      "evidence": [
-        {
-          "feedback_id": "F042",
-          "quote": "My ticket was closed without the problem being resolved."
-        },
-        {
-          "feedback_id": "F046",
-          "quote": "my issue is still open after two weeks"
-        },
-        {
-          "feedback_id": "F016",
-          "quote": "It has been a month and I am still waiting."
-        }
-      ]
-    },
-    {
-      "title": "Orders go missing, arrive late or arrive wrong",
-      "detail": "Delivery has 6 negative entries. They include an order marked delivered that never arrived, tracking that stopped updating, slow express shipping, damaged goods and the wrong item.",
-      "evidence": [
-        {
-          "feedback_id": "F069",
-          "quote": "The courier marked my order as delivered, but nobody came to my address."
-        },
-        {
-          "feedback_id": "F002",
-          "quote": "The tracking page has been stuck on 'shipped' for a week."
+          "feedback_id": "F027",
+          "quote": "My order arrived nine days late and nobody sent me an update."
         },
         {
           "feedback_id": "F072",
           "quote": "I paid for express shipping and it still took six days."
         },
         {
-          "feedback_id": "F013",
-          "quote": "the speaker inside was scratched"
+          "feedback_id": "F002",
+          "quote": "The tracking page has been stuck on 'shipped' for a week."
         },
         {
-          "feedback_id": "F029",
-          "quote": "I ordered the white earbuds and received black ones."
+          "feedback_id": "F069",
+          "quote": "The courier marked my order as delivered, but nobody came to my address."
         }
       ]
     },
     {
-      "title": "App stability and connectivity problems",
-      "detail": "Connectivity and Sync has 3 negative entries out of 4. Customers report the app crashing during watch sync and an earbud dropping during calls.",
+      "title": "App crashes and is hard to use",
+      "detail": "One customer says the app crashes on every watch sync. Others report menus that moved after an update and text too small to read.",
+      "themes": [
+        "App and Watch Interface"
+      ],
       "evidence": [
         {
           "feedback_id": "F078",
           "quote": "The app crashes every time I try to sync my watch!"
         },
         {
-          "feedback_id": "F038",
-          "quote": "The left earbud keeps disconnecting from Bluetooth in the middle of calls."
+          "feedback_id": "F017",
+          "quote": "Since the latest update the menus have moved and I can't find my sleep tracking."
+        },
+        {
+          "feedback_id": "F023",
+          "quote": "The text in the app is tiny and cannot be enlarged."
+        }
+      ]
+    },
+    {
+      "title": "Hardware parts failing early",
+      "detail": "Customers report a charging case hinge coming loose and a watch strap snapping within weeks of normal use.",
+      "themes": [
+        "Build Quality and Durability"
+      ],
+      "evidence": [
+        {
+          "feedback_id": "F030",
+          "quote": "The hinge on the charging case came loose within a month."
+        },
+        {
+          "feedback_id": "F057",
+          "quote": "The strap snapped after five weeks of normal use!"
         }
       ]
     }
   ],
   "appreciated_features": [
     {
-      "title": "Audio quality",
-      "detail": "Audio Quality is the most positive product theme, with 4 positive entries out of 6. Customers praise noise cancellation, bass and clarity.",
+      "title": "Sound quality and noise cancellation",
+      "detail": "Customers praise the noise cancellation, the deep bass and the clear vocals.",
+      "themes": [
+        "Audio Performance"
+      ],
       "evidence": [
         {
           "feedback_id": "F024",
@@ -120,123 +147,103 @@
       ]
     },
     {
-      "title": "Design, comfort and build",
-      "detail": "Customers like how the products look and feel. Some report strong durability and waterproofing.",
+      "title": "Helpful support agents",
+      "detail": "When customers reach an agent, they value quick fixes, hassle-free replacements and follow-up calls.",
+      "themes": [
+        "Support Agent Experience"
+      ],
       "evidence": [
         {
-          "feedback_id": "F014",
-          "quote": "Love the design of this watch"
+          "feedback_id": "F005",
+          "quote": "I appreciated the follow-up call after my repair"
         },
-        {
-          "feedback_id": "F015",
-          "quote": "These are so comfortable that I forget I am wearing them."
-        },
-        {
-          "feedback_id": "F077",
-          "quote": "It has survived several drops without a scratch."
-        },
-        {
-          "feedback_id": "F059",
-          "quote": "the waterproofing has held up perfectly"
-        }
-      ]
-    },
-    {
-      "title": "Helpful support once a customer gets through",
-      "detail": "Customer Service has 4 positive entries, praising quick fixes, smooth warranty claims and follow-up.",
-      "evidence": [
         {
           "feedback_id": "F008",
           "quote": "replaced my faulty earbuds without any fuss"
         },
         {
-          "feedback_id": "F039",
-          "quote": "The warranty claim was handled smoothly from start to finish."
-        },
-        {
           "feedback_id": "F056",
           "quote": "Chat support solved my pairing problem in ten minutes."
-        },
-        {
-          "feedback_id": "F005",
-          "quote": "I appreciated the follow-up call after my repair"
         }
       ]
     },
     {
-      "title": "Fast, flexible delivery when it works",
-      "detail": "Delivery has 4 positive entries, which mention same-day delivery, early arrival, good packaging and helpful rescheduling.",
+      "title": "Fast and flexible deliveries",
+      "detail": "Customers value same-day delivery, early arrivals and couriers who reschedule to suit them.",
+      "themes": [
+        "Delivery Speed and Scheduling"
+      ],
       "evidence": [
         {
           "feedback_id": "F060",
           "quote": "Same-day delivery in my city worked perfectly."
         },
         {
-          "feedback_id": "F074",
-          "quote": "arrived a full day earlier than promised"
-        },
-        {
           "feedback_id": "F066",
           "quote": "rescheduled to a time that suited me"
+        },
+        {
+          "feedback_id": "F074",
+          "quote": "The parcel arrived a full day earlier than promised."
         }
       ]
     },
     {
-      "title": "Easy setup and seamless switching",
-      "detail": "Customers praise quick guided setup, multi-device switching and a readable watch interface.",
+      "title": "Good value, especially with discounts",
+      "detail": "Customers see the products as good value against competitors and at sale prices. One customer credits the student discount with making the purchase affordable.",
+      "themes": [
+        "Pricing and Value",
+        "Discounts and Promotions"
+      ],
       "evidence": [
         {
-          "feedback_id": "F020",
-          "quote": "Setup took two minutes. The app walks you through every step."
+          "feedback_id": "F034",
+          "quote": "At the sale price these earbuds are excellent value for money."
         },
         {
-          "feedback_id": "F064",
-          "quote": "Switching between my phone & laptop is effortless."
+          "feedback_id": "F051",
+          "quote": "you get what you pay for"
         },
         {
-          "feedback_id": "F071",
-          "quote": "the screen is easy to read outdoors"
+          "feedback_id": "F062",
+          "quote": "Cheaper than the competing brand and it has the same features."
+        },
+        {
+          "feedback_id": "F036",
+          "quote": "The student discount made this affordable for me."
+        }
+      ]
+    },
+    {
+      "title": "Robust build and waterproofing",
+      "detail": "Customers report products that survive drops and regular swimming.",
+      "themes": [
+        "Build Quality and Durability"
+      ],
+      "evidence": [
+        {
+          "feedback_id": "F059",
+          "quote": "the waterproofing has held up perfectly"
+        },
+        {
+          "feedback_id": "F077",
+          "quote": "It has survived several drops without a scratch."
         }
       ]
     }
   ],
   "recurring_complaints": [
     {
-      "title": "Short battery life",
-      "detail": "Reported in all 4 Battery Life entries.",
-      "evidence": [
-        {
-          "feedback_id": "F032",
-          "quote": "barely lasts two hours now"
-        },
-        {
-          "feedback_id": "F041",
-          "quote": "I expected the advertised seven days."
-        }
-      ]
-    },
-    {
-      "title": "Hard to contact support",
-      "detail": "Customers report slow or no responses across email, chatbot and phone, and missing information about support hours.",
+      "title": "Unreachable or ineffective support",
+      "detail": "Customers repeatedly describe being unable to reach support or having their issues left unresolved.",
+      "themes": [
+        "Support Access and Resolution"
+      ],
       "evidence": [
         {
           "feedback_id": "F004",
           "quote": "have not received a single reply"
         },
-        {
-          "feedback_id": "F070",
-          "quote": "Your chatbot goes round in circles"
-        },
-        {
-          "feedback_id": "F031",
-          "quote": "What are the support hours at weekends? I could not find them on the website."
-        }
-      ]
-    },
-    {
-      "title": "Unresolved tickets and delayed refunds",
-      "detail": "Several customers say their issues remain open or were closed without a fix.",
-      "evidence": [
         {
           "feedback_id": "F042",
           "quote": "My ticket was closed without the problem being resolved."
@@ -246,41 +253,94 @@
           "quote": "my issue is still open after two weeks"
         },
         {
-          "feedback_id": "F016",
-          "quote": "My refund was promised within five days."
+          "feedback_id": "F070",
+          "quote": "Your chatbot goes round in circles"
+        },
+        {
+          "feedback_id": "F076",
+          "quote": "then the call was disconnected"
         }
       ]
     },
     {
-      "title": "Poor tracking updates and late deliveries",
-      "detail": "Order Tracking Updates has 3 negative entries out of 4, and late deliveries come up repeatedly.",
+      "title": "Poor battery life",
+      "detail": "Short battery life is reported for both the earbuds and the watch.",
+      "themes": [
+        "Battery Life"
+      ],
+      "evidence": [
+        {
+          "feedback_id": "F032",
+          "quote": "The battery on my Nimbus Buds barely lasts two hours now"
+        },
+        {
+          "feedback_id": "F041",
+          "quote": "I expected the advertised seven days."
+        },
+        {
+          "feedback_id": "F049",
+          "quote": "the battery life is poor"
+        },
+        {
+          "feedback_id": "F067",
+          "quote": "dies before my commute ends"
+        }
+      ]
+    },
+    {
+      "title": "Slow delivery and missing tracking updates",
+      "detail": "Customers report delays, slow express shipping and tracking that is stuck or wrong.",
+      "themes": [
+        "Delivery Speed and Scheduling",
+        "Order Tracking and Updates"
+      ],
       "evidence": [
         {
           "feedback_id": "F027",
-          "quote": "arrived nine days late and nobody sent me an update"
+          "quote": "nobody sent me an update"
+        },
+        {
+          "feedback_id": "F072",
+          "quote": "it still took six days"
         },
         {
           "feedback_id": "F002",
           "quote": "stuck on 'shipped' for a week"
         },
         {
-          "feedback_id": "F072",
-          "quote": "it still took six days"
+          "feedback_id": "F069",
+          "quote": "marked my order as delivered, but nobody came"
         }
       ]
     },
     {
-      "title": "Price not justified",
-      "detail": "Pricing and Value has 4 negative entries out of 8. Customers cite high prices, costly accessories and a price rise.",
+      "title": "App usability and stability",
+      "detail": "Customers report crashes, hard-to-find features after an update, and text that is too small.",
+      "themes": [
+        "App and Watch Interface"
+      ],
       "evidence": [
         {
-          "feedback_id": "F073",
-          "quote": "with no extra features to justify it"
+          "feedback_id": "F078",
+          "quote": "The app crashes every time I try to sync my watch!"
         },
         {
-          "feedback_id": "F055",
-          "quote": "Good speaker, but not at this price."
+          "feedback_id": "F017",
+          "quote": "I can't find my sleep tracking"
         },
+        {
+          "feedback_id": "F023",
+          "quote": "My parents struggle to use it."
+        }
+      ]
+    },
+    {
+      "title": "Prices seen as too high",
+      "detail": "Customers object to the overall price, to the cost of accessories, and to a sudden price rise.",
+      "themes": [
+        "Pricing and Value"
+      ],
+      "evidence": [
         {
           "feedback_id": "F035",
           "quote": "Replacement straps cost a third of the watch itself."
@@ -288,13 +348,148 @@
         {
           "feedback_id": "F053",
           "quote": "You raised the price by 20 percent"
+        },
+        {
+          "feedback_id": "F055",
+          "quote": "Good speaker, but not at this price."
+        },
+        {
+          "feedback_id": "F073",
+          "quote": "with no extra features to justify it"
         }
       ]
     },
     {
-      "title": "App usability issues",
-      "detail": "App and Interface Usability has 3 negative entries out of 7. Customers mention moved menus, tiny text and crashes.",
+      "title": "Parts breaking early",
+      "detail": "Customers report a case hinge and a strap failing within weeks.",
+      "themes": [
+        "Build Quality and Durability"
+      ],
       "evidence": [
+        {
+          "feedback_id": "F030",
+          "quote": "came loose within a month"
+        },
+        {
+          "feedback_id": "F057",
+          "quote": "I expected better materials."
+        }
+      ]
+    },
+    {
+      "title": "Refund and warranty problems",
+      "detail": "One customer's refund is weeks overdue, and another was charged for a warranty they assumed was included.",
+      "themes": [
+        "Warranty and Refunds"
+      ],
+      "evidence": [
+        {
+          "feedback_id": "F016",
+          "quote": "It has been a month and I am still waiting."
+        },
+        {
+          "feedback_id": "F033",
+          "quote": "I was charged extra for a warranty that I assumed was included in the price."
+        }
+      ]
+    },
+    {
+      "title": "Website friction",
+      "detail": "One customer had to re-enter their address repeatedly at checkout, and another could not find weekend support hours on the website.",
+      "themes": [
+        "Website and Checkout"
+      ],
+      "evidence": [
+        {
+          "feedback_id": "F006",
+          "quote": "made me enter my address three times"
+        },
+        {
+          "feedback_id": "F031",
+          "quote": "I could not find them on the website."
+        }
+      ]
+    }
+  ],
+  "suggested_improvements": [
+    {
+      "action": "Add a clear route from the chatbot to a human agent, set response-time targets for email and phone, and require customer confirmation before a ticket is closed.",
+      "problem_addressed": "Support that is hard to reach and leaves issues unresolved",
+      "owner": "Customer Service",
+      "priority": "High",
+      "rationale": "Being unable to get help is the most widespread serious complaint. It also undermines the good experiences customers have once they reach an agent.",
+      "themes": [
+        "Support Access and Resolution"
+      ],
+      "evidence": [
+        {
+          "feedback_id": "F004",
+          "quote": "I have sent three emails in two weeks and have not received a single reply"
+        },
+        {
+          "feedback_id": "F042",
+          "quote": "My ticket was closed without the problem being resolved."
+        },
+        {
+          "feedback_id": "F046",
+          "quote": "my issue is still open after two weeks"
+        },
+        {
+          "feedback_id": "F050",
+          "quote": "I am waiting for the outcome."
+        },
+        {
+          "feedback_id": "F070",
+          "quote": "there is no way to reach a human"
+        },
+        {
+          "feedback_id": "F076",
+          "quote": "I waited 45 minutes on hold and then the call was disconnected."
+        }
+      ]
+    },
+    {
+      "action": "Investigate why earbud batteries degrade within months and why the watch drains overnight in power saving mode, and check that the advertised battery claims match real-world use.",
+      "problem_addressed": "Battery life far below expectations",
+      "owner": "Product Engineering",
+      "priority": "High",
+      "rationale": "Battery failures affect both product lines and make customers consider returning otherwise well-liked products. The cause is not stated in the feedback and needs testing.",
+      "themes": [
+        "Battery Life"
+      ],
+      "evidence": [
+        {
+          "feedback_id": "F032",
+          "quote": "they are only three months old"
+        },
+        {
+          "feedback_id": "F041",
+          "quote": "Watch battery drains overnight even in power saving mode"
+        },
+        {
+          "feedback_id": "F049",
+          "quote": "I can't decide whether to keep them."
+        },
+        {
+          "feedback_id": "F067",
+          "quote": "dies before my commute ends"
+        }
+      ]
+    },
+    {
+      "action": "Fix the watch sync crash, add adjustable text size, and make features such as sleep tracking easy to find after updates.",
+      "problem_addressed": "App crashes and usability problems",
+      "owner": "App Development",
+      "priority": "High",
+      "rationale": "A crash on sync stops the watch from working as intended, and the small text and moved menus shut some users out.",
+      "themes": [
+        "App and Watch Interface"
+      ],
+      "evidence": [
+        {
+          "feedback_id": "F078",
+          "quote": "The app crashes every time I try to sync my watch!"
+        },
         {
           "feedback_id": "F017",
           "quote": "the menus have moved and I can't find my sleep tracking"
@@ -302,16 +497,47 @@
         {
           "feedback_id": "F023",
           "quote": "The text in the app is tiny and cannot be enlarged."
-        },
-        {
-          "feedback_id": "F078",
-          "quote": "The app crashes every time I try to sync my watch!"
         }
       ]
     },
     {
-      "title": "Parts breaking early",
-      "detail": "Durability and Build Quality has 2 negative entries, both describing failures within weeks.",
+      "action": "Audit courier performance on express and standard shipments, send proactive delay notifications, and investigate orders marked delivered that customers did not receive.",
+      "problem_addressed": "Late deliveries and unreliable tracking",
+      "owner": "Logistics",
+      "priority": "Medium",
+      "rationale": "Delays without updates and false delivery scans damage trust, even though many deliveries arrive quickly.",
+      "themes": [
+        "Delivery Speed and Scheduling",
+        "Order Tracking and Updates"
+      ],
+      "evidence": [
+        {
+          "feedback_id": "F027",
+          "quote": "My order arrived nine days late and nobody sent me an update."
+        },
+        {
+          "feedback_id": "F072",
+          "quote": "I paid for express shipping and it still took six days."
+        },
+        {
+          "feedback_id": "F002",
+          "quote": "The tracking page has been stuck on 'shipped' for a week."
+        },
+        {
+          "feedback_id": "F069",
+          "quote": "The courier marked my order as delivered, but nobody came to my address."
+        }
+      ]
+    },
+    {
+      "action": "Run failure analysis on charging case hinges and watch straps to find out why they break within weeks.",
+      "problem_addressed": "Early hardware failures",
+      "owner": "Quality Assurance",
+      "priority": "Medium",
+      "rationale": "Early breakage contradicts the premium build that other customers praise. The cause is not given in the feedback and needs investigating.",
+      "themes": [
+        "Build Quality and Durability"
+      ],
       "evidence": [
         {
           "feedback_id": "F030",
@@ -324,140 +550,22 @@
       ]
     },
     {
-      "title": "Checkout problems",
-      "detail": "Both Website and Checkout entries are negative.",
+      "action": "Make clear at checkout what warranty is included, and track refunds against the promised timeline.",
+      "problem_addressed": "Refund delays and unclear warranty charges",
+      "owner": "Customer Service and E-commerce",
+      "priority": "Low",
+      "rationale": "One customer is waiting well past a promised refund date and another was surprised by a warranty charge. Both are fixable with clearer communication and tracking.",
+      "themes": [
+        "Warranty and Refunds"
+      ],
       "evidence": [
-        {
-          "feedback_id": "F006",
-          "quote": "made me enter my address three times"
-        },
-        {
-          "feedback_id": "F003",
-          "quote": "The coupon code did not work at checkout"
-        }
-      ]
-    }
-  ],
-  "suggested_improvements": [
-    {
-      "action": "Investigate the reported battery drain on Nimbus Buds and the watch, including drain in power saving mode, and check whether real-world battery life matches the advertised figures.",
-      "problem_addressed": "Short battery life",
-      "owner": "Product Engineering / QA",
-      "priority": "High",
-      "rationale": "All 4 Battery Life entries are negative, and the problem leads customers to question keeping the product.",
-      "evidence": [
-        {
-          "feedback_id": "F032",
-          "quote": "barely lasts two hours now, and they are only three months old"
-        },
-        {
-          "feedback_id": "F041",
-          "quote": "even in power saving mode"
-        },
-        {
-          "feedback_id": "F049",
-          "quote": "I can't decide whether to keep them"
-        }
-      ]
-    },
-    {
-      "action": "Add a route to a human agent from the chatbot, set and track email response targets, review why calls drop after long holds, and publish support hours on the website.",
-      "problem_addressed": "Difficulty reaching support",
-      "owner": "Customer Service Operations",
-      "priority": "High",
-      "rationale": "Support Channel Access has 3 negative entries out of 5, and customers describe being unable to get any response.",
-      "evidence": [
-        {
-          "feedback_id": "F070",
-          "quote": "there is no way to reach a human"
-        },
-        {
-          "feedback_id": "F076",
-          "quote": "then the call was disconnected"
-        },
-        {
-          "feedback_id": "F031",
-          "quote": "I could not find them on the website"
-        }
-      ]
-    },
-    {
-      "action": "Allow tickets to close only after the customer confirms the issue is resolved, and monitor refunds against the promised timeframe with escalation when one is overdue.",
-      "problem_addressed": "Unresolved tickets and delayed refunds",
-      "owner": "Customer Service / Finance",
-      "priority": "High",
-      "rationale": "Customers report tickets closed without a fix and refunds weeks late, which undermines trust in the brand.",
-      "evidence": [
-        {
-          "feedback_id": "F042",
-          "quote": "closed without the problem being resolved"
-        },
         {
           "feedback_id": "F016",
-          "quote": "It has been a month and I am still waiting."
-        }
-      ]
-    },
-    {
-      "action": "Investigate the app crashes during watch sync and the reported Bluetooth drops, and review the navigation changes in the latest update, including adding adjustable text size.",
-      "problem_addressed": "App stability, connectivity and usability",
-      "owner": "Software / App Team",
-      "priority": "High",
-      "rationale": "Connectivity and Sync has 3 negative entries out of 4, and App and Interface Usability has 3 negative entries.",
-      "evidence": [
-        {
-          "feedback_id": "F078",
-          "quote": "The app crashes every time I try to sync my watch!"
+          "quote": "My refund was promised within five days."
         },
         {
-          "feedback_id": "F038",
-          "quote": "keeps disconnecting from Bluetooth in the middle of calls"
-        },
-        {
-          "feedback_id": "F023",
-          "quote": "cannot be enlarged"
-        }
-      ]
-    },
-    {
-      "action": "Review courier performance on tracking updates, delivery confirmation and express delivery times, and send customers proactive notice of delays.",
-      "problem_addressed": "Late, missing and poorly tracked deliveries",
-      "owner": "Logistics",
-      "priority": "Medium",
-      "rationale": "Delivery has 6 negative entries, including an order that was marked delivered but never arrived.",
-      "evidence": [
-        {
-          "feedback_id": "F069",
-          "quote": "marked my order as delivered, but nobody came"
-        },
-        {
-          "feedback_id": "F027",
-          "quote": "nobody sent me an update"
-        },
-        {
-          "feedback_id": "F072",
-          "quote": "I paid for express shipping"
-        }
-      ]
-    },
-    {
-      "action": "Investigate the early failures of charging case hinges and watch straps, and review replacement strap pricing.",
-      "problem_addressed": "Durability and accessory cost",
-      "owner": "Product Engineering / Pricing",
-      "priority": "Medium",
-      "rationale": "Customers report parts breaking within weeks and consider replacement parts too expensive.",
-      "evidence": [
-        {
-          "feedback_id": "F030",
-          "quote": "came loose within a month"
-        },
-        {
-          "feedback_id": "F057",
-          "quote": "I expected better materials."
-        },
-        {
-          "feedback_id": "F035",
-          "quote": "That is far too expensive."
+          "feedback_id": "F033",
+          "quote": "I was charged extra for a warranty that I assumed was included in the price."
         }
       ]
     }
