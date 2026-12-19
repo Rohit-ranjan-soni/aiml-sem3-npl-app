@@ -1,0 +1,80 @@
+# Customer Feedback Intelligence System Using LLMs
+
+NLP Applications (S1-26_AIMLCZG519), Assignment 1, PS-1
+
+The notebook cleans customer feedback, uses Claude (through the Anthropic API) to classify it, find its sentiment and extract themes, then produces an insight report and charts.
+
+## Files
+
+| Path | Contents |
+|---|---|
+| `feedback_intelligence.ipynb` | Source code, prompts, results and discussion |
+| `data/customer_feedback_raw.csv` | Input dataset: 78 raw entries, 69 after cleaning |
+| `data/reference_labels.csv` | Expected labels, used only for evaluation |
+| `outputs/` | Created by the run: charts, results, and all prompts and LLM responses |
+| `screenshots/` | Prayogshala Virtual Lab screenshot |
+| `.env.example` | Template for the configuration properties |
+
+The dataset is synthetic. It was created for this assignment with AI assistance and contains no real customer data.
+
+## 1. Install
+
+Python 3.10 or later and internet access to `api.anthropic.com` are required.
+
+```bash
+cd Assignment-1
+python3 -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+python -m ipykernel install --user --name feedback-intelligence
+```
+
+## 2. Configure the API key
+
+The key is read from the `ANTHROPIC_API_KEY` environment variable and is never written in the code. Use either option:
+
+**Option A: `.env` file**
+
+```bash
+cp .env.example .env             # skip if .env already exists
+```
+
+Then open `.env` and fill in the key:
+
+```properties
+ANTHROPIC_API_KEY=your-key-here
+ANTHROPIC_MODEL=claude-opus-5-5
+```
+
+**Option B: environment variable**
+
+```bash
+export ANTHROPIC_API_KEY="your-key-here"
+```
+
+An environment variable takes priority over `.env`. `ANTHROPIC_MODEL` is optional. Keys are created in the Claude Console (<https://platform.claude.com>).
+
+## 3. Run
+
+```bash
+jupyter notebook feedback_intelligence.ipynb
+```
+
+Choose the `feedback-intelligence` kernel, then **Run > Run All Cells**. A full run makes 29 API calls.
+
+To run it without opening the notebook:
+
+```bash
+jupyter nbconvert --to notebook --execute --inplace \
+  --ExecutePreprocessor.kernel_name=feedback-intelligence feedback_intelligence.ipynb
+```
+
+## Troubleshooting
+
+| Message | What to do |
+|---|---|
+| `ANTHROPIC_API_KEY is not set` | Fill in `.env`, or export the variable, then restart the kernel |
+| `AuthenticationError` | The key is wrong or has been revoked |
+| `credit balance is too low` | Add credits under Billing in the Claude Console |
+| `APIConnectionError` | The machine cannot reach `api.anthropic.com` |
+| `returned ids ... do not match` | The LLM skipped or repeated an entry; run the cell again |

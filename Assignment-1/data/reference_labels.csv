@@ -1,0 +1,70 @@
+feedback_id,category,sentiment,ambiguous
+F001,User Experience,Negative,0
+F002,Delivery,Negative,0
+F003,Pricing,Negative,1
+F004,Customer Service,Negative,0
+F005,Customer Service,Positive,0
+F006,User Experience,Negative,0
+F007,Pricing,Neutral,0
+F008,Customer Service,Positive,0
+F009,Customer Service,Neutral,0
+F010,Delivery,Neutral,0
+F011,User Experience,Negative,0
+F012,Product Quality,Neutral,1
+F013,Delivery,Negative,0
+F014,Product Quality,Positive,0
+F015,User Experience,Positive,0
+F016,Customer Service,Negative,0
+F017,User Experience,Negative,0
+F018,Product Quality,Neutral,0
+F019,Delivery,Positive,0
+F020,User Experience,Positive,0
+F022,Pricing,Neutral,0
+F023,User Experience,Negative,0
+F024,Product Quality,Positive,0
+F025,User Experience,Neutral,0
+F026,Customer Service,Negative,0
+F027,Delivery,Negative,0
+F028,User Experience,Neutral,0
+F029,Delivery,Negative,0
+F030,Product Quality,Negative,0
+F031,Customer Service,Neutral,0
+F032,Product Quality,Negative,0
+F033,Pricing,Negative,0
+F034,Pricing,Positive,0
+F035,Pricing,Negative,0
+F036,Pricing,Positive,0
+F038,Product Quality,Negative,0
+F039,Customer Service,Positive,0
+F040,Product Quality,Neutral,0
+F041,Product Quality,Negative,0
+F042,Customer Service,Negative,0
+F044,User Experience,Neutral,0
+F045,Delivery,Neutral,0
+F046,Customer Service,Negative,1
+F047,Pricing,Neutral,0
+F049,Product Quality,Neutral,1
+F050,Customer Service,Neutral,0
+F051,Pricing,Neutral,1
+F052,Product Quality,Positive,0
+F053,Pricing,Negative,0
+F055,Pricing,Negative,1
+F056,Customer Service,Positive,0
+F057,Product Quality,Negative,0
+F058,Product Quality,Negative,0
+F059,Product Quality,Positive,0
+F060,Delivery,Positive,0
+F062,Pricing,Positive,0
+F063,Delivery,Neutral,0
+F064,User Experience,Positive,0
+F066,Delivery,Positive,0
+F067,Product Quality,Negative,1
+F069,Delivery,Negative,0
+F070,Customer Service,Negative,0
+F071,User Experience,Positive,0
+F072,Delivery,Negative,0
+F073,Pricing,Negative,0
+F074,Delivery,Positive,0
+F076,Customer Service,Negative,0
+F077,Product Quality,Positive,0
+F078,User Experience,Negative,0

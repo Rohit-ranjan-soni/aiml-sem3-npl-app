@@ -1,0 +1,14 @@
+# API keys: never commit these
+.env
+.local
+*.local
+
+# Lab screenshots show student credentials
+**/screenshots/*
+!**/screenshots/.gitkeep
+
+# Python, Jupyter, macOS
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

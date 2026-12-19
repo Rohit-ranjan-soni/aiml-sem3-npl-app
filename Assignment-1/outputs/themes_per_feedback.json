@@ -1,0 +1,1139 @@
+[
+  {
+    "feedback_id":"F001",
+    "themes":[
+      {
+        "theme":"touch controls",
+        "sentiment":"Negative"
+      }
+    ],
+    "concerns":[
+      "touch controls too sensitive",
+      "music pauses when adjusting earbud"
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F002",
+    "themes":[
+      {
+        "theme":"order tracking",
+        "sentiment":"Negative"
+      }
+    ],
+    "concerns":[
+      "tracking stuck on shipped for a week"
+    ],
+    "expectations":[
+      "wants to know where order is"
+    ]
+  },
+  {
+    "feedback_id":"F003",
+    "themes":[
+      {
+        "theme":"coupon code",
+        "sentiment":"Negative"
+      }
+    ],
+    "concerns":[
+      "coupon code failed at checkout",
+      "paid full amount"
+    ],
+    "expectations":[
+      "coupon discount applied at checkout"
+    ]
+  },
+  {
+    "feedback_id":"F004",
+    "themes":[
+      {
+        "theme":"email support response",
+        "sentiment":"Negative"
+      }
+    ],
+    "concerns":[
+      "no reply to three emails in two weeks"
+    ],
+    "expectations":[
+      "reply to emails"
+    ]
+  },
+  {
+    "feedback_id":"F005",
+    "themes":[
+      {
+        "theme":"repair follow-up call",
+        "sentiment":"Positive"
+      }
+    ],
+    "concerns":[
+
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F006",
+    "themes":[
+      {
+        "theme":"website checkout process",
+        "sentiment":"Negative"
+      }
+    ],
+    "concerns":[
+      "address entered three times before order accepted"
+    ],
+    "expectations":[
+      "address accepted on first entry"
+    ]
+  },
+  {
+    "feedback_id":"F007",
+    "themes":[
+      {
+        "theme":"festive sale",
+        "sentiment":"Neutral"
+      }
+    ],
+    "concerns":[
+
+    ],
+    "expectations":[
+      "information about festive sale before purchase"
+    ]
+  },
+  {
+    "feedback_id":"F008",
+    "themes":[
+      {
+        "theme":"earbud replacement",
+        "sentiment":"Positive"
+      },
+      {
+        "theme":"support agent service",
+        "sentiment":"Positive"
+      }
+    ],
+    "concerns":[
+      "faulty earbuds"
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F009",
+    "themes":[
+      {
+        "theme":"address change support",
+        "sentiment":"Neutral"
+      }
+    ],
+    "concerns":[
+
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F010",
+    "themes":[
+      {
+        "theme":"delivery time",
+        "sentiment":"Positive"
+      }
+    ],
+    "concerns":[
+
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F011",
+    "themes":[
+      {
+        "theme":"user manual",
+        "sentiment":"Negative"
+      },
+      {
+        "theme":"device pairing instructions",
+        "sentiment":"Negative"
+      }
+    ],
+    "concerns":[
+      "manual only has pictures",
+      "no explanation of pairing two devices"
+    ],
+    "expectations":[
+      "manual explains how to pair two devices"
+    ]
+  },
+  {
+    "feedback_id":"F012",
+    "themes":[
+      {
+        "theme":"overall product",
+        "sentiment":"Neutral"
+      }
+    ],
+    "concerns":[
+
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F013",
+    "themes":[
+      {
+        "theme":"shipping packaging",
+        "sentiment":"Negative"
+      },
+      {
+        "theme":"product condition",
+        "sentiment":"Negative"
+      }
+    ],
+    "concerns":[
+      "box crushed on arrival",
+      "speaker scratched"
+    ],
+    "expectations":[
+      "product arrives undamaged"
+    ]
+  },
+  {
+    "feedback_id":"F014",
+    "themes":[
+      {
+        "theme":"watch design",
+        "sentiment":"Positive"
+      }
+    ],
+    "concerns":[
+
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F015",
+    "themes":[
+      {
+        "theme":"wearing comfort",
+        "sentiment":"Positive"
+      }
+    ],
+    "concerns":[
+
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F016",
+    "themes":[
+      {
+        "theme":"refund processing time",
+        "sentiment":"Negative"
+      }
+    ],
+    "concerns":[
+      "refund not received after a month",
+      "promised five-day refund not met"
+    ],
+    "expectations":[
+      "refund within five days as promised"
+    ]
+  },
+  {
+    "feedback_id":"F017",
+    "themes":[
+      {
+        "theme":"software update",
+        "sentiment":"Negative"
+      },
+      {
+        "theme":"menu navigation",
+        "sentiment":"Negative"
+      },
+      {
+        "theme":"sleep tracking",
+        "sentiment":"Negative"
+      }
+    ],
+    "concerns":[
+      "menus moved after update",
+      "cannot find sleep tracking"
+    ],
+    "expectations":[
+      "easy access to sleep tracking"
+    ]
+  },
+  {
+    "feedback_id":"F018",
+    "themes":[
+      {
+        "theme":"product performance",
+        "sentiment":"Neutral"
+      }
+    ],
+    "concerns":[
+
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F019",
+    "themes":[
+      {
+        "theme":"product packaging",
+        "sentiment":"Positive"
+      },
+      {
+        "theme":"packaging recyclability",
+        "sentiment":"Positive"
+      },
+      {
+        "theme":"delivery condition",
+        "sentiment":"Positive"
+      }
+    ],
+    "concerns":[
+
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F020",
+    "themes":[
+      {
+        "theme":"setup process",
+        "sentiment":"Positive"
+      },
+      {
+        "theme":"app setup guidance",
+        "sentiment":"Positive"
+      }
+    ],
+    "concerns":[
+
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F022",
+    "themes":[
+      {
+        "theme":"bundle discounts",
+        "sentiment":"Neutral"
+      }
+    ],
+    "concerns":[
+
+    ],
+    "expectations":[
+      "bundle discounts for buying two pairs"
+    ]
+  },
+  {
+    "feedback_id":"F023",
+    "themes":[
+      {
+        "theme":"app text size",
+        "sentiment":"Negative"
+      },
+      {
+        "theme":"app accessibility",
+        "sentiment":"Negative"
+      }
+    ],
+    "concerns":[
+      "app text too small",
+      "text cannot be enlarged",
+      "difficult for older users"
+    ],
+    "expectations":[
+      "ability to enlarge app text"
+    ]
+  },
+  {
+    "feedback_id":"F024",
+    "themes":[
+      {
+        "theme":"noise cancellation",
+        "sentiment":"Positive"
+      }
+    ],
+    "concerns":[
+
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F025",
+    "themes":[
+      {
+        "theme":"home screen widgets",
+        "sentiment":"Neutral"
+      }
+    ],
+    "concerns":[
+
+    ],
+    "expectations":[
+      "option to customise home screen widgets"
+    ]
+  },
+  {
+    "feedback_id":"F026",
+    "themes":[
+      {
+        "theme":"support agent behaviour",
+        "sentiment":"Negative"
+      }
+    ],
+    "concerns":[
+      "rude agent",
+      "agent read from script",
+      "agent did not listen"
+    ],
+    "expectations":[
+      "agent who listens"
+    ]
+  },
+  {
+    "feedback_id":"F027",
+    "themes":[
+      {
+        "theme":"delivery time",
+        "sentiment":"Negative"
+      },
+      {
+        "theme":"order status updates",
+        "sentiment":"Negative"
+      }
+    ],
+    "concerns":[
+      "order nine days late",
+      "no delivery updates"
+    ],
+    "expectations":[
+      "timely delivery",
+      "order status updates",
+      "to be contacted"
+    ]
+  },
+  {
+    "feedback_id":"F028",
+    "themes":[
+      {
+        "theme":"app display modes",
+        "sentiment":"Neutral"
+      }
+    ],
+    "concerns":[
+
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F029",
+    "themes":[
+      {
+        "theme":"order accuracy",
+        "sentiment":"Negative"
+      },
+      {
+        "theme":"replacement shipment",
+        "sentiment":"Negative"
+      }
+    ],
+    "concerns":[
+      "wrong colour earbuds received",
+      "waiting for replacement shipment"
+    ],
+    "expectations":[
+      "receive white earbuds as ordered"
+    ]
+  },
+  {
+    "feedback_id":"F030",
+    "themes":[
+      {
+        "theme":"charging case hinge",
+        "sentiment":"Negative"
+      }
+    ],
+    "concerns":[
+      "hinge came loose within a month"
+    ],
+    "expectations":[
+      "durable charging case hinge"
+    ]
+  },
+  {
+    "feedback_id":"F031",
+    "themes":[
+      {
+        "theme":"weekend support hours",
+        "sentiment":"Neutral"
+      },
+      {
+        "theme":"website information",
+        "sentiment":"Negative"
+      }
+    ],
+    "concerns":[
+      "support hours not found on website"
+    ],
+    "expectations":[
+      "weekend support hours listed on website"
+    ]
+  },
+  {
+    "feedback_id":"F032",
+    "themes":[
+      {
+        "theme":"battery life",
+        "sentiment":"Negative"
+      }
+    ],
+    "concerns":[
+      "battery lasts only two hours",
+      "degraded after three months"
+    ],
+    "expectations":[
+      "battery should last longer on a three-month-old product"
+    ]
+  },
+  {
+    "feedback_id":"F033",
+    "themes":[
+      {
+        "theme":"warranty charge",
+        "sentiment":"Negative"
+      }
+    ],
+    "concerns":[
+      "charged extra for warranty"
+    ],
+    "expectations":[
+      "warranty included in price"
+    ]
+  },
+  {
+    "feedback_id":"F034",
+    "themes":[
+      {
+        "theme":"value for money",
+        "sentiment":"Positive"
+      }
+    ],
+    "concerns":[
+
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F035",
+    "themes":[
+      {
+        "theme":"replacement strap price",
+        "sentiment":"Negative"
+      }
+    ],
+    "concerns":[
+      "replacement straps too expensive"
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F036",
+    "themes":[
+      {
+        "theme":"student discount",
+        "sentiment":"Positive"
+      }
+    ],
+    "concerns":[
+
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F038",
+    "themes":[
+      {
+        "theme":"Bluetooth connectivity",
+        "sentiment":"Negative"
+      }
+    ],
+    "concerns":[
+      "left earbud disconnects during calls"
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F039",
+    "themes":[
+      {
+        "theme":"warranty claim process",
+        "sentiment":"Positive"
+      }
+    ],
+    "concerns":[
+
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F040",
+    "themes":[
+      {
+        "theme":"speaker size",
+        "sentiment":"Neutral"
+      },
+      {
+        "theme":"sound quality",
+        "sentiment":"Neutral"
+      }
+    ],
+    "concerns":[
+
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F041",
+    "themes":[
+      {
+        "theme":"watch battery life",
+        "sentiment":"Negative"
+      }
+    ],
+    "concerns":[
+      "battery drains overnight in power saving mode"
+    ],
+    "expectations":[
+      "advertised seven-day battery life"
+    ]
+  },
+  {
+    "feedback_id":"F042",
+    "themes":[
+      {
+        "theme":"support ticket resolution",
+        "sentiment":"Negative"
+      }
+    ],
+    "concerns":[
+      "ticket closed without resolution"
+    ],
+    "expectations":[
+      "problem resolved before ticket closure"
+    ]
+  },
+  {
+    "feedback_id":"F044",
+    "themes":[
+      {
+        "theme":"touch gestures",
+        "sentiment":"Neutral"
+      }
+    ],
+    "concerns":[
+      "learning curve for touch gestures"
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F045",
+    "themes":[
+      {
+        "theme":"order delivery",
+        "sentiment":"Neutral"
+      }
+    ],
+    "concerns":[
+      "order split into separate parcels"
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F046",
+    "themes":[
+      {
+        "theme":"support staff manner",
+        "sentiment":"Positive"
+      },
+      {
+        "theme":"issue resolution time",
+        "sentiment":"Negative"
+      }
+    ],
+    "concerns":[
+      "issue unresolved after two weeks"
+    ],
+    "expectations":[
+      "issue to be resolved"
+    ]
+  },
+  {
+    "feedback_id":"F047",
+    "themes":[
+      {
+        "theme":"price",
+        "sentiment":"Neutral"
+      }
+    ],
+    "concerns":[
+
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F049",
+    "themes":[
+      {
+        "theme":"sound quality",
+        "sentiment":"Positive"
+      },
+      {
+        "theme":"battery life",
+        "sentiment":"Negative"
+      }
+    ],
+    "concerns":[
+      "poor battery life"
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F050",
+    "themes":[
+      {
+        "theme":"support ticket process",
+        "sentiment":"Neutral"
+      }
+    ],
+    "concerns":[
+
+    ],
+    "expectations":[
+      "outcome of support ticket"
+    ]
+  },
+  {
+    "feedback_id":"F051",
+    "themes":[
+      {
+        "theme":"value for money",
+        "sentiment":"Positive"
+      }
+    ],
+    "concerns":[
+
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F052",
+    "themes":[
+      {
+        "theme":"sound quality",
+        "sentiment":"Positive"
+      }
+    ],
+    "concerns":[
+
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F053",
+    "themes":[
+      {
+        "theme":"price increase",
+        "sentiment":"Negative"
+      }
+    ],
+    "concerns":[
+      "price raised by 20 percent"
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F055",
+    "themes":[
+      {
+        "theme":"speaker quality",
+        "sentiment":"Positive"
+      },
+      {
+        "theme":"price",
+        "sentiment":"Negative"
+      }
+    ],
+    "concerns":[
+      "price too high"
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F056",
+    "themes":[
+      {
+        "theme":"chat support",
+        "sentiment":"Positive"
+      }
+    ],
+    "concerns":[
+
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F057",
+    "themes":[
+      {
+        "theme":"strap durability",
+        "sentiment":"Negative"
+      }
+    ],
+    "concerns":[
+      "strap snapped after five weeks"
+    ],
+    "expectations":[
+      "better materials"
+    ]
+  },
+  {
+    "feedback_id":"F058",
+    "themes":[
+      {
+        "theme":"speaker audio quality",
+        "sentiment":"Negative"
+      }
+    ],
+    "concerns":[
+      "speaker crackles above 60 percent volume"
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F059",
+    "themes":[
+      {
+        "theme":"waterproofing",
+        "sentiment":"Positive"
+      }
+    ],
+    "concerns":[
+
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F060",
+    "themes":[
+      {
+        "theme":"same-day delivery",
+        "sentiment":"Positive"
+      }
+    ],
+    "concerns":[
+
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F062",
+    "themes":[
+      {
+        "theme":"price",
+        "sentiment":"Positive"
+      }
+    ],
+    "concerns":[
+
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F063",
+    "themes":[
+      {
+        "theme":"shipping speed",
+        "sentiment":"Negative"
+      },
+      {
+        "theme":"delivery slot selection",
+        "sentiment":"Neutral"
+      }
+    ],
+    "concerns":[
+      "standard shipping took a week"
+    ],
+    "expectations":[
+      "option to choose a delivery slot"
+    ]
+  },
+  {
+    "feedback_id":"F064",
+    "themes":[
+      {
+        "theme":"multi-device switching",
+        "sentiment":"Positive"
+      }
+    ],
+    "concerns":[
+
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F066",
+    "themes":[
+      {
+        "theme":"delivery partner communication",
+        "sentiment":"Positive"
+      }
+    ],
+    "concerns":[
+
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F067",
+    "themes":[
+      {
+        "theme":"earbuds battery life",
+        "sentiment":"Negative"
+      }
+    ],
+    "concerns":[
+      "earbuds die before commute ends"
+    ],
+    "expectations":[
+      "battery lasting a full commute"
+    ]
+  },
+  {
+    "feedback_id":"F069",
+    "themes":[
+      {
+        "theme":"delivery status accuracy",
+        "sentiment":"Negative"
+      }
+    ],
+    "concerns":[
+      "order marked delivered but not received"
+    ],
+    "expectations":[
+      "order actually delivered to address"
+    ]
+  },
+  {
+    "feedback_id":"F070",
+    "themes":[
+      {
+        "theme":"chatbot support",
+        "sentiment":"Negative"
+      },
+      {
+        "theme":"human agent access",
+        "sentiment":"Negative"
+      }
+    ],
+    "concerns":[
+      "chatbot goes in circles",
+      "no way to reach a human"
+    ],
+    "expectations":[
+      "ability to reach a human agent"
+    ]
+  },
+  {
+    "feedback_id":"F071",
+    "themes":[
+      {
+        "theme":"watch interface",
+        "sentiment":"Positive"
+      },
+      {
+        "theme":"outdoor screen readability",
+        "sentiment":"Positive"
+      }
+    ],
+    "concerns":[
+
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F072",
+    "themes":[
+      {
+        "theme":"express shipping speed",
+        "sentiment":"Negative"
+      }
+    ],
+    "concerns":[
+      "express shipping took six days"
+    ],
+    "expectations":[
+      "faster delivery for paid express shipping"
+    ]
+  },
+  {
+    "feedback_id":"F073",
+    "themes":[
+      {
+        "theme":"smartwatch price",
+        "sentiment":"Negative"
+      },
+      {
+        "theme":"feature set",
+        "sentiment":"Negative"
+      }
+    ],
+    "concerns":[
+      "price nearly double competitors",
+      "no extra features to justify price"
+    ],
+    "expectations":[
+      "price in line with similar smartwatches"
+    ]
+  },
+  {
+    "feedback_id":"F074",
+    "themes":[
+      {
+        "theme":"delivery speed",
+        "sentiment":"Positive"
+      }
+    ],
+    "concerns":[
+
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F076",
+    "themes":[
+      {
+        "theme":"phone support wait",
+        "sentiment":"Negative"
+      }
+    ],
+    "concerns":[
+      "45-minute hold time",
+      "call disconnected"
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F077",
+    "themes":[
+      {
+        "theme":"build quality",
+        "sentiment":"Positive"
+      },
+      {
+        "theme":"drop durability",
+        "sentiment":"Positive"
+      }
+    ],
+    "concerns":[
+
+    ],
+    "expectations":[
+
+    ]
+  },
+  {
+    "feedback_id":"F078",
+    "themes":[
+      {
+        "theme":"app sync stability",
+        "sentiment":"Negative"
+      }
+    ],
+    "concerns":[
+      "app crashes when syncing watch"
+    ],
+    "expectations":[
+      "app syncs watch without crashing"
+    ]
+  }
+]
