@@ -9,13 +9,22 @@ The notebook cleans customer feedback, uses Claude (through the Anthropic API) t
 | Path | Contents |
 |---|---|
 | `feedback_intelligence.ipynb` | Source code, prompts, results and discussion |
-| `data/customer_feedback_raw.csv` | Input dataset: 78 raw entries, 69 after cleaning |
+| `data/customer_feedback_raw.csv` | Input dataset: 78 raw entries, 69 after cleaning. The notebook also contains a copy and uses it if this file is missing |
 | `data/reference_labels.csv` | Expected labels, used only for evaluation |
 | `outputs/` | Created by the run: charts, results, and all prompts and LLM responses |
 | `screenshots/` | Prayogshala Virtual Lab screenshot |
 | `.env.example` | Template for the configuration properties |
 
 The dataset is synthetic. It was created for this assignment and contains no real customer data.
+
+## Quick start: one file
+
+`feedback_intelligence.ipynb` works on its own, with no other files.
+
+1. Open it in Jupyter and choose **Run > Run All Cells**.
+2. Paste the Anthropic API key into the hidden box when asked.
+
+The notebook installs its packages, creates the dataset and writes the results to `outputs/`. Python 3.10 or later is required. If the machine does not allow packages to be installed into its default Python, use the steps below.
 
 ## 1. Install
 
@@ -73,7 +82,8 @@ jupyter nbconvert --to notebook --execute --inplace \
 
 | Message | What to do |
 |---|---|
-| `ANTHROPIC_API_KEY is not set` | Fill in `.env`, or export the variable, then restart the kernel |
+| `ANTHROPIC_API_KEY is not set` | Run the cell again and paste the key, or fill in `.env` |
+| `No module named 'anthropic'` | Run the first code cell, which installs the packages, then restart the kernel and run all cells |
 | `The API key was rejected` | The key is wrong or has been revoked |
 | `credit balance is too low` | Add credits under Billing in the Claude Console |
 | `Cannot reach the Anthropic API` | The machine cannot reach `api.anthropic.com` |
