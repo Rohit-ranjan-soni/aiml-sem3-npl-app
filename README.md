@@ -8,25 +8,42 @@ Coursework for NLP Applications (S1-26_AIMLCZG519), M.Tech. AIML.
 
 ## Run Assignment 1 on Prayogshala
 
-Only one file is needed: [`feedback_intelligence.ipynb`](Assignment-1/feedback_intelligence.ipynb). Download it, open it in Jupyter in the lab, choose **Run > Run All Cells** and paste your own Anthropic API key into the hidden box when asked.
+Work inside `~/workspace`: the lab permanently deletes everything else when the machine shuts down. Keep the portal tab open, because a session ends after 15 minutes without activity.
 
-### Alternative: full setup with Git
-
-Python 3.10 or later and internet access to `api.anthropic.com` and `github.com` are required.
+**1. Set up.** Open a terminal in the lab and run:
 
 ```bash
+cd ~/workspace
 git clone https://github.com/Rohit-ranjan-soni/aiml-sem3-npl-app.git
 cd aiml-sem3-npl-app/Assignment-1
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-python -m ipykernel install --user --name feedback-intelligence
+python --version                 # must be 3.10 or later
+python -m venv .venv
+.venv/bin/pip install -r requirements.txt
+.venv/bin/python -m ipykernel install --user --name feedback-intelligence
 cp .env.example .env
+nano .env                        # add your own ANTHROPIC_API_KEY, then save
 ```
 
-Add your own `ANTHROPIC_API_KEY` to `.env`, open `feedback_intelligence.ipynb`, choose the `feedback-intelligence` kernel and run all cells. See the [Assignment 1 README](Assignment-1/README.md) for details and troubleshooting.
+**2. Run.** This takes about 3 minutes and prints little while it works. Do not press Ctrl+C.
 
-The notebook is stored without results. The files in `Assignment-1/outputs/` come from a test run outside the lab, and running the notebook in this folder replaces them. That run used a stricter rule for flagging ambiguous feedback than the current prompt, so the saved ambiguity flags do not match the code until the notebook is run again.
+```bash
+rm -f outputs/*
+.venv/bin/jupyter nbconvert --to notebook --execute --inplace \
+  --ExecutePreprocessor.kernel_name=feedback-intelligence feedback_intelligence.ipynb
+date && ls -la outputs
+```
+
+The run worked if there is no error and `outputs` lists 16 files with the current time. Open the notebook to see the results.
+
+**3. Save the results** and copy the file off the lab machine:
+
+```bash
+tar czf ~/workspace/lab-results.tar.gz feedback_intelligence.ipynb outputs data
+```
+
+**On a new lab machine,** the project in `~/workspace` is still there, but the kernel has to be registered again with the `ipykernel install` command. If `.venv` no longer works, delete it and repeat the setup.
+
+The notebook is stored without results. The files in `Assignment-1/outputs/` come from a run on the Prayogshala Virtual Lab on 20 December 2026. See the [Assignment 1 README](Assignment-1/README.md) for details and troubleshooting.
 
 ## Rules for the team
 

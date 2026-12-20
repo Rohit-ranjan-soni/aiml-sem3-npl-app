@@ -25,13 +25,13 @@
       "evidence": "the price is too high compared to competing products"
     },
     {
-      "theme": "Delivery timeliness",
+      "theme": "Delivery delay",
       "category": "Delivery",
       "sentiment": "Negative",
       "evidence": "The delivery was delayed"
     },
     {
-      "theme": "Customer support response",
+      "theme": "Unsatisfactory support response",
       "category": "Customer Service",
       "sentiment": "Negative",
       "evidence": "customer support did not provide a satisfactory response"
@@ -52,15 +52,15 @@
       "origin": "Stated by customer"
     },
     {
-      "suggestion": "Improve the quality of customer support responses so customer issues are resolved satisfactorily",
+      "suggestion": "Improve the quality of customer support responses, particularly for delivery-related enquiries",
       "origin": "Inferred from concern"
     }
   ],
-  "overall_sentiment": "Neutral",
-  "overall_summary": "The customer praises the product's excellent design and impressive features. However, they are dissatisfied with the high price compared to competitors, a delayed delivery, and an unsatisfactory response from customer support. They recommend improving the delivery process and offering better pricing options.",
+  "overall_sentiment": "Negative",
+  "overall_summary": "The customer praises the product's excellent design and impressive features. However, they find the price too high compared with competitors, experienced a delayed delivery, and did not receive a satisfactory response from customer support. They recommend improving the delivery process and offering better pricing options.",
   "most_critical_issue": {
     "issue": "Customer support did not provide a satisfactory response",
     "category": "Customer Service",
-    "justification": "Support is the channel meant to resolve other problems such as the delayed delivery, so its failure compounds the customer's frustration and leaves issues unresolved, which strongly increases the risk of losing a customer who otherwise likes the product. It is also something the business can act on quickly, for example by following up with this customer and reviewing support responses. It outranks the delivery delay, which has already occurred and needs longer-term process changes, and the pricing concern, which is a strategic decision that cannot be changed immediately and does not stop the customer from valuing the product."
+    "justification": "Support is the point where the business can act fastest to recover an unhappy customer. The feedback does not say why the customer contacted support, but an unsatisfactory response leaves whatever problem they raised unresolved and compounds frustration from other issues such as the delayed delivery. That combination raises the risk of losing a customer who otherwise values the product. It outranks the delivery delay, which has already happened and needs longer-term process changes. It also outranks pricing, which is a strategic matter that cannot be changed quickly and did not stop the purchase."
   }
 }

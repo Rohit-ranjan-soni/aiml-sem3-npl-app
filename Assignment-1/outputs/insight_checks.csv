@@ -1,25 +1,25 @@
 Section,Insight,Entries cited,Quotes are real,Sentiment fits,Recurrence holds,Themes match
-Major concern,Support is hard to reach and issues go unresolved,6,True,True,,True
-Major concern,Battery life falls far short of expectations,4,True,True,,True
-Major concern,Late deliveries and unreliable tracking,4,True,True,,True
-Major concern,App crashes and is hard to use,3,True,True,,True
-Major concern,Hardware parts failing early,2,True,True,,True
-Appreciated feature,Sound quality and noise cancellation,3,True,True,,True
-Appreciated feature,Helpful support agents,3,True,True,,True
-Appreciated feature,Fast and flexible deliveries,3,True,True,,True
-Appreciated feature,"Good value, especially with discounts",4,True,True,,True
+Major concern,Batteries drain far faster than expected,4,True,True,,True
+Major concern,Customers cannot reach support or get timely replies,5,True,True,,True
+Major concern,Orders go missing or stall without updates,3,True,True,,True
+Major concern,App crashes and usability problems,3,True,True,,True
+Major concern,Parts breaking within weeks,2,True,True,,True
+Appreciated feature,Excellent sound and noise cancellation,3,True,True,,True
+Appreciated feature,Helpful support once customers reach an agent,3,True,True,,True
+Appreciated feature,Fast and flexible delivery,4,True,True,,True
 Appreciated feature,Robust build and waterproofing,2,True,True,,True
-Recurring complaint,Unreachable or ineffective support,5,True,True,True,True
+Appreciated feature,Good value for money,3,True,True,,True
 Recurring complaint,Poor battery life,4,True,True,True,True
-Recurring complaint,Slow delivery and missing tracking updates,4,True,True,True,True
-Recurring complaint,App usability and stability,3,True,True,True,True
-Recurring complaint,Prices seen as too high,4,True,True,True,True
-Recurring complaint,Parts breaking early,2,True,True,True,True
-Recurring complaint,Refund and warranty problems,2,True,True,True,True
-Recurring complaint,Website friction,2,True,True,True,True
-Suggested improvement,"Add a clear route from the chatbot to a human agent, set response-time targets for email and phone, and require customer confirmation before a ticket is closed.",6,True,True,,True
-Suggested improvement,"Investigate why earbud batteries degrade within months and why the watch drains overnight in power saving mode, and check that the advertised battery claims match real-world use.",4,True,True,,True
-Suggested improvement,"Fix the watch sync crash, add adjustable text size, and make features such as sleep tracking easy to find after updates.",3,True,True,,True
-Suggested improvement,"Audit courier performance on express and standard shipments, send proactive delay notifications, and investigate orders marked delivered that customers did not receive.",4,True,True,,True
-Suggested improvement,Run failure analysis on charging case hinges and watch straps to find out why they break within weeks.,2,True,True,,True
-Suggested improvement,"Make clear at checkout what warranty is included, and track refunds against the promised timeline.",2,True,True,,True
+Recurring complaint,Support is hard to reach,5,True,True,True,True
+Recurring complaint,Support cases left unresolved or handled poorly,3,True,True,True,True
+Recurring complaint,Missing tracking updates and lost orders,3,True,True,True,True
+Recurring complaint,Slow delivery,2,True,True,True,True
+Recurring complaint,App problems,3,True,True,True,True
+Recurring complaint,Prices seen as too high or unclear,5,True,True,True,True
+Recurring complaint,Components failing early,2,True,True,True,True
+Suggested improvement,"Investigate why earbud and watch batteries drain quickly, including testing returned units against the advertised battery life, and offer replacements to affected customers.",4,True,True,,True
+Suggested improvement,"Add a route from the chatbot to a human agent, set and monitor response-time targets for email and phone, offer callbacks instead of long holds, and publish support hours, including weekends, on the website.",5,True,True,,True
+Suggested improvement,"Stop closing tickets until the customer confirms the issue is resolved, and review agent coaching on listening to customers rather than following scripts.",3,True,True,,True
+Suggested improvement,"Send proactive delay notifications, investigate why tracking stalls with the courier partners, and set up a fast process for orders marked as delivered that never arrived.",4,True,True,,True
+Suggested improvement,"Fix the app crash during watch sync, add an option to enlarge text, and make features moved in the latest update, such as sleep tracking, easy to find again.",3,True,True,,True
+Suggested improvement,"Investigate the charging case hinge and watch strap failures, and make it clear at checkout whether a warranty is included in the price.",3,True,True,,True

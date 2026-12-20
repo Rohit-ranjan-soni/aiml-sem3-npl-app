@@ -69,7 +69,7 @@ An environment variable takes priority over `.env`. `ANTHROPIC_MODEL` is optiona
 jupyter notebook feedback_intelligence.ipynb
 ```
 
-Choose the `feedback-intelligence` kernel, then **Run > Run All Cells**. A full run makes 29 API calls, plus a few more if the LLM leaves entries out and they are sent again. The test run took about 2.5 minutes and cost about $0.72.
+Choose the `feedback-intelligence` kernel, then **Run > Run All Cells**. A full run makes 29 API calls, plus a few more if the LLM leaves entries out and they are sent again. The run on Prayogshala took about 2.5 minutes and cost about $0.73.
 
 To run it without opening the notebook:
 
@@ -83,6 +83,7 @@ jupyter nbconvert --to notebook --execute --inplace \
 | Message | What to do |
 |---|---|
 | `ANTHROPIC_API_KEY is not set` | Run the cell again and paste the key, or fill in `.env` |
+| `No matching distribution found for anthropic` | Python is older than 3.10. Create the environment with a newer version |
 | `No module named 'anthropic'` | Run the first code cell, which installs the packages, then restart the kernel and run all cells |
 | `The API key was rejected` | The key is wrong or has been revoked |
 | `credit balance is too low` | Add credits under Billing in the Claude Console |

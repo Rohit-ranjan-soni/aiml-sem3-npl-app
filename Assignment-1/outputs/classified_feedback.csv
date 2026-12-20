@@ -1,70 +1,70 @@
 feedback_id,source,product,clean_text,category,sentiment,ambiguous,reason
-F001,Product Review,Nimbus Buds,The touch controls are too sensitive. I pause my music whenever I adjust an earbud.,User Experience,Negative,False,Oversensitive touch controls make the earbuds awkward to use.
-F002,Social Media,Nimbus Buds,The tracking page has been stuck on 'shipped' for a week. Where is my order?,Delivery,Negative,False,Tracking has been stuck for a week and the order has not arrived.
-F003,Email,Nimbus Buds,"The coupon code did not work at checkout, so I ended up paying the full amount.",Pricing,Negative,False,A failed coupon meant the customer paid full price.
-F004,Email,Nimbus Speaker,I have sent three emails in two weeks and have not received a single reply?,Customer Service,Negative,False,Several emails to support went unanswered.
-F005,Survey,Nimbus Speaker,I appreciated the follow-up call after my repair to check that everything was working.,Customer Service,Positive,False,The customer valued the follow-up call after the repair.
-F006,Email,Nimbus App,The website made me enter my address three times before it accepted my order.,User Experience,Negative,False,The website checkout made ordering frustrating.
+F001,Product Review,Nimbus Buds,The touch controls are too sensitive. I pause my music whenever I adjust an earbud.,User Experience,Negative,True,"Oversensitive touch controls are a usability complaint, though it could be seen as a design or quality issue."
+F002,Social Media,Nimbus Buds,The tracking page has been stuck on 'shipped' for a week. Where is my order?,Delivery,Negative,False,The order tracking has stalled and the parcel has not arrived.
+F003,Email,Nimbus Buds,"The coupon code did not work at checkout, so I ended up paying the full amount.",Pricing,Negative,True,"A failed discount code meant paying full price, though the checkout failure could also count as a website usability issue."
+F004,Email,Nimbus Speaker,I have sent three emails in two weeks and have not received a single reply?,Customer Service,Negative,False,Support has not replied to repeated emails.
+F005,Survey,Nimbus Speaker,I appreciated the follow-up call after my repair to check that everything was working.,Customer Service,Positive,False,The customer valued the support follow-up call after the repair.
+F006,Email,Nimbus App,The website made me enter my address three times before it accepted my order.,User Experience,Negative,False,A frustrating website checkout process is a usability problem.
 F007,Unknown,Nimbus Speaker,Is there going to be a festive sale? I would like to know before I buy.,Pricing,Neutral,False,A question about upcoming discounts with no complaint.
-F008,Product Review,Nimbus Buds,The support agent replaced my faulty earbuds without any fuss. Brilliant service.,Customer Service,Positive,False,The support agent handled the replacement smoothly.
-F009,Survey,Nimbus Watch,I contacted support to change my address and they updated it.,Customer Service,Neutral,False,A factual account of support updating an address.
-F010,Survey,Nimbus Watch,"Delivered on the fifth day, within the estimated window.",Delivery,Neutral,True,Delivery on time is stated factually and could also read as mild satisfaction.
-F011,Survey,Nimbus Speaker,The manual only has pictures and does not explain how to pair two devices.,User Experience,Negative,False,"The manual is unclear about pairing, which is a usability complaint."
-F012,Survey,Unknown,"It is okay, I guess.",Product Quality,Neutral,True,"A vague lukewarm remark with no clear topic, so the category is uncertain."
-F013,Email,Nimbus Speaker,The box was crushed when it reached me and the speaker inside was scratched.,Delivery,Negative,False,The parcel arrived crushed and the product was damaged in transit.
-F014,Social Media,Nimbus Watch,"Love the design of this watch, it looks great with both formal and casual clothes.",Product Quality,Positive,False,The customer praises the watch's design.
-F015,Product Review,Nimbus Buds,These are so comfortable that I forget I am wearing them.,User Experience,Positive,False,The customer praises the wearing comfort.
+F008,Product Review,Nimbus Buds,The support agent replaced my faulty earbuds without any fuss. Brilliant service.,Customer Service,Positive,True,"The customer praises a smooth warranty replacement, though the faulty earbuds also touch on product quality."
+F009,Survey,Nimbus Watch,I contacted support to change my address and they updated it.,Customer Service,Neutral,True,"A factual account of a resolved support request, which could also be read as mildly positive."
+F010,Survey,Nimbus Watch,"Delivered on the fifth day, within the estimated window.",Delivery,Positive,True,"Delivery arrived within the promised window, though the factual tone could be read as neutral."
+F011,Survey,Nimbus Speaker,The manual only has pictures and does not explain how to pair two devices.,User Experience,Negative,False,"The manual fails to explain pairing, a usability problem."
+F012,Survey,Unknown,"It is okay, I guess.",Product Quality,Neutral,True,"Vague lukewarm remark with no clear topic, so category is a guess."
+F013,Email,Nimbus Speaker,The box was crushed when it reached me and the speaker inside was scratched.,Delivery,Negative,True,"Crushed box led to a scratched speaker, a shipping damage issue though product condition is also involved."
+F014,Social Media,Nimbus Watch,"Love the design of this watch, it looks great with both formal and casual clothes.",Product Quality,Positive,False,"Praise for the watch's design, which falls under product quality."
+F015,Product Review,Nimbus Buds,These are so comfortable that I forget I am wearing them.,User Experience,Positive,True,"Comfort is listed under user experience, though it could be seen as product design."
 F016,Email,Nimbus Buds,My refund was promised within five days. It has been a month and I am still waiting.,Customer Service,Negative,False,A promised refund is a month overdue.
-F017,Social Media,Nimbus App,Since the latest update the menus have moved and I can't find my sleep tracking.,User Experience,Negative,False,The update rearranged the menus and the customer cannot find a feature.
-F018,Survey,Nimbus Buds,"Works as described. Nothing special, nothing wrong with it.",Product Quality,Neutral,False,"A factual statement that the product works as described, with no praise or complaint."
-F019,Survey,Nimbus Speaker,"Packaging was neat, secure and fully recyclable. Arrived in perfect condition.",Delivery,Positive,False,The customer praises the packaging and the condition on arrival.
-F020,Product Review,Nimbus Buds,Setup took two minutes. The app walks you through every step.,User Experience,Positive,False,Setup was quick and the app's guidance was easy to follow.
-F022,Survey,Nimbus Buds,I paid the full price. Bundle discounts for buying two pairs would be a nice addition.,Pricing,Neutral,False,A suggestion about bundle discounts without a real complaint.
-F023,Email,Nimbus App,The text in the app is tiny and cannot be enlarged. My parents struggle to use it.,User Experience,Negative,False,"The app's tiny, non-adjustable text makes it hard to use."
-F024,Product Review,Nimbus Buds,Noise cancellation is excellent on trains and flights.,Product Quality,Positive,False,Praises the noise cancellation performance.
-F025,Unknown,Nimbus App,I would like an option to customise the widgets on the home screen.,User Experience,Neutral,False,A feature suggestion for the app without a complaint.
-F026,Social Media,Nimbus Speaker,The agent was rude and kept reading from a script instead of listening to me.,Customer Service,Negative,False,Complains about a rude support agent.
-F027,Email,Nimbus Watch,My order arrived nine days late and nobody sent me an update. Contact me at [email],Delivery,Negative,False,The order arrived late with no tracking updates.
+F017,Social Media,Nimbus App,Since the latest update the menus have moved and I can't find my sleep tracking.,User Experience,Negative,False,An update moved the menus and the customer cannot find a feature.
+F018,Survey,Nimbus Buds,"Works as described. Nothing special, nothing wrong with it.",Product Quality,Neutral,True,"Factual statement that the product works as described, which could also read as mildly positive."
+F019,Survey,Nimbus Speaker,"Packaging was neat, secure and fully recyclable. Arrived in perfect condition.",Delivery,Positive,False,Secure packaging and the item arrived in perfect condition.
+F020,Product Review,Nimbus Buds,Setup took two minutes. The app walks you through every step.,User Experience,Positive,False,"Quick, guided setup through the app."
+F022,Survey,Nimbus Buds,I paid the full price. Bundle discounts for buying two pairs would be a nice addition.,Pricing,Neutral,True,"A suggestion for bundle discounts without a clear complaint, though paying full price could imply mild dissatisfaction."
+F023,Email,Nimbus App,The text in the app is tiny and cannot be enlarged. My parents struggle to use it.,User Experience,Negative,False,"Tiny, non-adjustable app text makes the app hard to use."
+F024,Product Review,Nimbus Buds,Noise cancellation is excellent on trains and flights.,Product Quality,Positive,False,Praises the noise cancellation performance of the device.
+F025,Unknown,Nimbus App,I would like an option to customise the widgets on the home screen.,User Experience,Neutral,False,A feature suggestion about home screen customisation without a complaint.
+F026,Social Media,Nimbus Speaker,The agent was rude and kept reading from a script instead of listening to me.,Customer Service,Negative,False,"Complains about a rude, scripted support agent."
+F027,Email,Nimbus Watch,My order arrived nine days late and nobody sent me an update. Contact me at [email],Delivery,Negative,False,The order arrived nine days late with no tracking updates.
 F028,Survey,Nimbus App,The app has a light mode and a dark mode. I use the default one.,User Experience,Neutral,False,A factual statement about the app's display modes.
-F029,Email,Nimbus Buds,I ordered the white earbuds and received black ones. Now I have to wait for another shipment.,Delivery,Negative,False,"The wrong colour was shipped, so a replacement shipment is needed."
+F029,Email,Nimbus Buds,I ordered the white earbuds and received black ones. Now I have to wait for another shipment.,Delivery,Negative,False,"The wrong colour item was shipped, causing a further wait."
 F030,Email,Nimbus Buds,The hinge on the charging case came loose within a month.,Product Quality,Negative,False,The charging case hinge failed within a month.
-F031,Email,Nimbus Watch,What are the support hours at weekends? I could not find them on the website.,Customer Service,Neutral,True,"A question about support hours, mixed with a mild complaint about the website."
-F032,Product Review,Nimbus Buds,"The battery on my Nimbus Buds barely lasts two hours now, and they are only three months old.",Product Quality,Negative,False,Battery life has degraded badly within three months.
-F033,Email,Nimbus Speaker,I was charged extra for a warranty that I assumed was included in the price.,Pricing,Negative,False,Customer objects to an unexpected extra charge for warranty.
-F034,Product Review,Nimbus Buds,At the sale price these earbuds are excellent value for money.,Pricing,Positive,False,Praises value for money at the sale price.
-F035,Email,Nimbus Watch,Replacement straps cost a third of the watch itself. That is far too expensive.,Pricing,Negative,False,Complains replacement straps are too expensive.
-F036,Survey,Nimbus Buds,The student discount made this affordable for me. Thank you.,Pricing,Positive,False,Grateful for a student discount making it affordable.
-F038,Email,Nimbus Buds,The left earbud keeps disconnecting from Bluetooth in the middle of calls.,Product Quality,Negative,False,Earbud has a recurring connectivity fault.
-F039,Product Review,Nimbus Watch,The warranty claim was handled smoothly from start to finish.,Customer Service,Positive,False,Warranty claim was handled smoothly.
-F040,Survey,Nimbus Speaker,The speaker is about the size of a coffee mug. Sound is average for this class.,Product Quality,Neutral,False,Factual description of size and average sound.
+F031,Email,Nimbus Watch,What are the support hours at weekends? I could not find them on the website.,Customer Service,Neutral,True,"A question about support hours, though the difficulty finding them on the website could suggest User Experience or Negative sentiment."
+F032,Product Review,Nimbus Buds,"The battery on my Nimbus Buds barely lasts two hours now, and they are only three months old.",Product Quality,Negative,False,Battery life has degraded badly after only three months.
+F033,Email,Nimbus Speaker,I was charged extra for a warranty that I assumed was included in the price.,Pricing,Negative,True,"The complaint is about an unexpected extra charge, though warranty could suggest Customer Service."
+F034,Product Review,Nimbus Buds,At the sale price these earbuds are excellent value for money.,Pricing,Positive,False,The customer praises the value for money at the sale price.
+F035,Email,Nimbus Watch,Replacement straps cost a third of the watch itself. That is far too expensive.,Pricing,Negative,False,Replacement straps are considered far too expensive.
+F036,Survey,Nimbus Buds,The student discount made this affordable for me. Thank you.,Pricing,Positive,False,The student discount made the product affordable.
+F038,Email,Nimbus Buds,The left earbud keeps disconnecting from Bluetooth in the middle of calls.,Product Quality,Negative,False,The earbud has a connectivity fault during calls.
+F039,Product Review,Nimbus Watch,The warranty claim was handled smoothly from start to finish.,Customer Service,Positive,False,The warranty claim was handled smoothly.
+F040,Survey,Nimbus Speaker,The speaker is about the size of a coffee mug. Sound is average for this class.,Product Quality,Neutral,False,Factual description of size and average sound quality.
 F041,Survey,Nimbus Watch,Watch battery drains overnight even in power saving mode. I expected the advertised seven days.,Product Quality,Negative,False,Battery drains far faster than advertised.
-F042,Email,Nimbus Watch,My ticket was closed without the problem being resolved.,Customer Service,Negative,False,Support ticket was closed without resolution.
-F044,Survey,Nimbus Buds,It took me a day to get used to the touch gestures. They are fine now.,User Experience,Positive,False,"Touch gestures took time to learn but are now fine, so overall satisfied with usability."
-F045,Unknown,Nimbus Buds,My order came in two separate parcels on different days.,Delivery,Neutral,False,A factual statement about a split shipment without an explicit complaint.
-F046,Survey,Nimbus Buds,"Support was polite, but my issue is still open after two weeks.",Customer Service,Negative,False,"Despite polite staff, the support issue remains unresolved after two weeks."
-F047,Survey,Nimbus Watch,Priced about the same as other mid-range smartwatches.,Pricing,Neutral,False,A factual price comparison with no judgement.
-F049,Product Review,Nimbus Buds,The sound is fantastic but the battery life is poor. I can't decide whether to keep them.,Product Quality,Neutral,False,"Equal praise for sound and criticism of battery, with the customer undecided."
-F050,Email,Nimbus Buds,Support asked for my invoice and serial number before opening a ticket. I am waiting for the outcome.,Customer Service,Neutral,False,A factual account of the support process with the outcome still pending.
-F051,Product Review,Nimbus Watch,"It is not cheap, but you get what you pay for.",Pricing,Positive,False,The customer feels the high price is justified by the value.
-F052,Product Review,Nimbus Speaker,Sound quality is superb for the size. The bass is deep & vocals stay clear.,Product Quality,Positive,False,Strong praise for the sound quality.
-F053,Social Media,Nimbus Speaker,You raised the price by 20 percent a week after I recommended it to friends. Disappointing.,Pricing,Negative,False,The customer is disappointed by a 20 percent price increase.
-F055,Product Review,Nimbus Speaker,"Good speaker, but not at this price.",Pricing,Negative,False,The main point is that the speaker is overpriced despite being good.
-F056,Survey,Nimbus Watch,Chat support solved my pairing problem in ten minutes.,Customer Service,Positive,False,Chat support quickly resolved the customer's issue.
-F057,Product Review,Nimbus Watch,The strap snapped after five weeks of normal use! I expected better materials.,Product Quality,Negative,False,"The strap broke early, indicating poor materials."
-F058,Product Review,Unknown,The speaker crackles at anything above 60 percent volume.,Product Quality,Negative,False,Speaker distortion is a device performance fault.
-F059,Product Review,Nimbus Watch,I swim with it three times a week and the waterproofing has held up perfectly.,Product Quality,Positive,False,Waterproofing has performed well under regular use.
-F060,Social Media,Nimbus Watch,Same-day delivery in my city worked perfectly.,Delivery,Positive,False,Same-day delivery worked as expected.
-F062,Product Review,Nimbus Speaker,Cheaper than the competing brand and it has the same features. A real bargain.,Pricing,Positive,False,The customer praises the value for money.
-F063,Survey,Nimbus Speaker,Standard shipping took a week. An option to choose a delivery slot would help.,Delivery,Neutral,True,"A factual shipping time plus a suggestion, with only a mild implied complaint."
-F064,Survey,Nimbus Buds,Switching between my phone & laptop is effortless.,User Experience,Positive,False,Switching between devices is easy to use.
-F066,Survey,Nimbus Watch,The delivery partner called ahead and rescheduled to a time that suited me.,Delivery,Positive,False,The delivery partner accommodated the customer's schedule.
-F067,Social Media,Nimbus Buds,"Great, another pair of earbuds that dies before my commute ends. Just what I needed.",Product Quality,Negative,False,Sarcastic complaint about poor battery life.
-F069,Email,Nimbus Watch,"The courier marked my order as delivered, but nobody came to my address.",Delivery,Negative,False,Order falsely marked as delivered is a delivery problem.
-F070,Social Media,Nimbus App,Your chatbot goes round in circles and there is no way to reach a human.,Customer Service,Negative,False,Complaint about an unhelpful support chatbot and no human contact.
-F071,Product Review,Nimbus Watch,The watch interface is smooth and the screen is easy to read outdoors.,User Experience,Positive,False,"Praises the smooth interface and readability, which are ease-of-use aspects."
-F072,Product Review,Nimbus Speaker,I paid for express shipping and it still took six days.,Delivery,Negative,False,Paid express shipping still arrived slowly; the main point is delivery time.
+F042,Email,Nimbus Watch,My ticket was closed without the problem being resolved.,Customer Service,Negative,False,A support ticket was closed without resolving the issue.
+F044,Survey,Nimbus Buds,It took me a day to get used to the touch gestures. They are fine now.,User Experience,Positive,True,"Touch gestures had a learning curve but are now fine, leaning mildly positive or arguably neutral."
+F045,Unknown,Nimbus Buds,My order came in two separate parcels on different days.,Delivery,Neutral,True,"Factual note about split shipment with no explicit complaint, though it could imply mild dissatisfaction."
+F046,Survey,Nimbus Buds,"Support was polite, but my issue is still open after two weeks.",Customer Service,Negative,False,Polite support does not offset an unresolved ticket after two weeks.
+F047,Survey,Nimbus Watch,Priced about the same as other mid-range smartwatches.,Pricing,Neutral,False,Factual price comparison with no judgement.
+F049,Product Review,Nimbus Buds,The sound is fantastic but the battery life is poor. I can't decide whether to keep them.,Product Quality,Neutral,False,Equal praise for sound and criticism of battery about the device itself.
+F050,Email,Nimbus Buds,Support asked for my invoice and serial number before opening a ticket. I am waiting for the outcome.,Customer Service,Neutral,True,"Factual description of the support process with outcome pending, though some may read it as an unresolved problem."
+F051,Product Review,Nimbus Watch,"It is not cheap, but you get what you pay for.",Pricing,Positive,True,"Acknowledges high cost but judges it fair value, which could also read as neutral."
+F052,Product Review,Nimbus Speaker,Sound quality is superb for the size. The bass is deep & vocals stay clear.,Product Quality,Positive,False,Clear praise for sound quality.
+F053,Social Media,Nimbus Speaker,You raised the price by 20 percent a week after I recommended it to friends. Disappointing.,Pricing,Negative,False,Customer is disappointed by a 20 percent price increase.
+F055,Product Review,Nimbus Speaker,"Good speaker, but not at this price.",Pricing,Negative,True,Main point is poor value for money despite praising the speaker.
+F056,Survey,Nimbus Watch,Chat support solved my pairing problem in ten minutes.,Customer Service,Positive,False,Praises chat support for quickly fixing a pairing issue.
+F057,Product Review,Nimbus Watch,The strap snapped after five weeks of normal use! I expected better materials.,Product Quality,Negative,False,"Strap broke early, indicating poor materials."
+F058,Product Review,Unknown,The speaker crackles at anything above 60 percent volume.,Product Quality,Negative,False,Reports a sound fault at higher volume.
+F059,Product Review,Nimbus Watch,I swim with it three times a week and the waterproofing has held up perfectly.,Product Quality,Positive,False,Waterproofing performs well under regular swimming.
+F060,Social Media,Nimbus Watch,Same-day delivery in my city worked perfectly.,Delivery,Positive,False,Same-day delivery worked as promised.
+F062,Product Review,Nimbus Speaker,Cheaper than the competing brand and it has the same features. A real bargain.,Pricing,Positive,False,Customer sees strong value for money versus competitors.
+F063,Survey,Nimbus Speaker,Standard shipping took a week. An option to choose a delivery slot would help.,Delivery,Neutral,True,States shipping time and suggests a feature; mild dissatisfaction could read as Negative.
+F064,Survey,Nimbus Buds,Switching between my phone & laptop is effortless.,User Experience,Positive,True,"Easy device switching is usability, though it could be seen as product performance."
+F066,Survey,Nimbus Watch,The delivery partner called ahead and rescheduled to a time that suited me.,Delivery,Positive,False,Delivery partner accommodated the customer's schedule.
+F067,Social Media,Nimbus Buds,"Great, another pair of earbuds that dies before my commute ends. Just what I needed.",Product Quality,Negative,False,Sarcastic complaint about short earbud battery life.
+F069,Email,Nimbus Watch,"The courier marked my order as delivered, but nobody came to my address.",Delivery,Negative,False,Order falsely marked delivered and never received.
+F070,Social Media,Nimbus App,Your chatbot goes round in circles and there is no way to reach a human.,Customer Service,Negative,False,Chatbot support is unhelpful with no human contact available.
+F071,Product Review,Nimbus Watch,The watch interface is smooth and the screen is easy to read outdoors.,User Experience,Positive,True,"Praises the smooth interface and readability, though screen readability could also count as product quality."
+F072,Product Review,Nimbus Speaker,I paid for express shipping and it still took six days.,Delivery,Negative,True,Express shipping was slow; the paid upgrade also touches on pricing.
 F073,Product Review,Nimbus Watch,"It costs nearly double what similar smartwatches cost, with no extra features to justify it.",Pricing,Negative,False,Complains the price is too high for the value offered.
 F074,Product Review,Nimbus Buds,The parcel arrived a full day earlier than promised.,Delivery,Positive,False,Parcel arrived earlier than promised.
-F076,Email,Nimbus Watch,I waited 45 minutes on hold and then the call was disconnected.,Customer Service,Negative,False,Long hold time and a dropped support call.
-F077,Product Review,Nimbus Watch,Build quality feels premium. It has survived several drops without a scratch.,Product Quality,Positive,False,Praises premium build and durability.
-F078,Product Review,Nimbus App,The app crashes every time I try to sync my watch!,User Experience,Negative,False,"The app crashes during sync, which is a problem with using the app."
+F076,Email,Nimbus Watch,I waited 45 minutes on hold and then the call was disconnected.,Customer Service,Negative,False,Long hold time followed by a dropped support call.
+F077,Product Review,Nimbus Watch,Build quality feels premium. It has survived several drops without a scratch.,Product Quality,Positive,False,Praises the premium build and durability.
+F078,Product Review,Nimbus App,The app crashes every time I try to sync my watch!,User Experience,Negative,True,"The app crashes during sync, which could also be seen as a product fault."
