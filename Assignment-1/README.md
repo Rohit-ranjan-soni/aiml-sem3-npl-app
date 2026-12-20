@@ -74,7 +74,8 @@ jupyter nbconvert --to notebook --execute --inplace \
 | Message | What to do |
 |---|---|
 | `ANTHROPIC_API_KEY is not set` | Fill in `.env`, or export the variable, then restart the kernel |
-| `AuthenticationError` | The key is wrong or has been revoked |
+| `The API key was rejected` | The key is wrong or has been revoked |
 | `credit balance is too low` | Add credits under Billing in the Claude Console |
-| `APIConnectionError` | The machine cannot reach `api.anthropic.com` |
+| `Cannot reach the Anthropic API` | The machine cannot reach `api.anthropic.com` |
+| Cells stay on `[*]` with no progress | Check that Jupyter is still running in the terminal. If it was stopped, start it again and choose **Run > Run All Cells** |
 | `no result for ... after 3 attempts` | The LLM kept leaving out an entry; run the cell again |
