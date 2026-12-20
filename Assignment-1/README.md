@@ -86,6 +86,6 @@ jupyter nbconvert --to notebook --execute --inplace \
 | `No module named 'anthropic'` | Run the first code cell, which installs the packages, then restart the kernel and run all cells |
 | `The API key was rejected` | The key is wrong or has been revoked |
 | `credit balance is too low` | Add credits under Billing in the Claude Console |
-| `Cannot reach the Anthropic API` | The machine cannot reach `api.anthropic.com` |
+| `The request to the Anthropic API failed` | The message gives the cause. `ConnectError` or a timeout means that the machine cannot reach `api.anthropic.com` |
 | Cells stay on `[*]` with no progress | Check that Jupyter is still running in the terminal. If it was stopped, start it again and choose **Run > Run All Cells** |
 | `no result for ... after 3 attempts` | The LLM kept leaving out an entry; run the cell again |
